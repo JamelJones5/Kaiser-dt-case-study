@@ -16,7 +16,7 @@ Joining her on the webinar was Caroline Pearson, executive director of the Peter
 
 The host, Stephen Parodi, MD, then turned to Dr. Lee: "I know that no project goes without financial consideration" [S10]. In her answer, she described how the product had evolved and then pointed to workforce results: "We've actually seen physician voluntary turnover go down to pre-pandemic levels," she said, adding, "I'm even seeing this now as a recruiting tool" [S10]. She gave no cost figures. No source examined for this case provides turnover data or discloses the financial terms of the technology.
 
-Within weeks, the financial backdrop sharpened. On January 26, 2026, more than 30,000 Kaiser workers in California and Hawaii went on strike [S12]. On February 6, Kaiser Permanente reported a 2025 operating margin of 1.1%, and its chief financial officer said the organization had "relied on our investment returns and the balance sheet to bridge the gap in our operating performance" [S11].
+Within weeks, the financial backdrop sharpened. On January 26, 2026, more than 30,000 Kaiser workers in California and Hawaii went on strike [S12]. On February 6, Kaiser Permanente and Risant Health reported a combined 2025 operating margin of 1.1%, and its chief financial officer said the organization had "relied on our investment returns and the balance sheet to bridge the gap in our operating performance" [S11].
 
 TPMG's physicians had embraced the AI scribe. The question was what came next, and who would decide what the tool was worth.
 
@@ -44,7 +44,7 @@ Kristine Lee came to the AI scribe as a practicing internist and a long-time TPM
 
 In Northern California, "our physician CEO saw the opportunity," TPMG's chief information officer, Brian Hoberman, MD, recalled [S4]. On August 14, 2023, TPMG began a limited two-week test with 47 physicians, who "reported favorable impressions of the AI scribe's capabilities" [S1]. Describing the first pilot, Dr. Lee said she deliberately did not start with the most tech-savvy physicians: "I included the most reticent folk in the pilot because that's really the big test" [S10]. (Recalling the pilot in late 2025, she put its length at a few weeks; the published study records two weeks [S1, S10].)
 
-The early results, she said, "were just astounding." "We were sitting on a gold mine," she added; "it wasn't like, oh, we're going to pilot for 6 months and do a business case" [S10]. Instead, TPMG licensed the tool for 10,000 physicians and staff and went live regionally on October 16, 2023 [S1]. Physicians ran it on TPMG-issued smartphones; "because of the pace of implementation," the team could not integrate it directly into the EHR, so physicians pulled the drafts into the record through a secure web interface [S1]. Training was a one-hour webinar, backed by at-the-elbow help, patient handouts and posters. Asking a patient's permission took about 30 seconds, and training stressed physicians' "ongoing responsibility" to review every note [S1]. Three lead physician champions were joined by 21 more, who recruited 200 champions in individual medical centers [S1].
+The early results, she said, "were just astounding." "We were sitting on a gold mine," she added; "it wasn't like, oh, we're going to pilot for 6 months and do a business case" [S10]. Instead, TPMG licensed the tool for 10,000 physicians and staff and went live regionally on October 16, 2023 [S1]. Physicians ran it on TPMG-issued smartphones; "because of the pace of implementation," the team could not integrate it directly into the EHR, so physicians pulled the drafts into the record through a secure web interface [S1]. Asking a patient's permission took about 30 seconds, and training stressed physicians' "ongoing responsibility" to review every note [S1]. Three lead physician champions were joined by 21 more, who recruited 200 champions in individual medical centers [S1].
 
 Dr. Lee credits peer-to-peer spread for the adoption that followed [S10]. On the day it was switched on for everyone, she said, "I literally saw doctors exiting their offices and running to their office mate's office being like, you've got to see this, this is amazing" [S10]. The skeptics, she added, "became the loudest, the biggest loudspeaker to everybody else" [S10].
 
@@ -56,7 +56,7 @@ Neither of TPMG's published studies names either vendor [S1, S7]. *Fierce Health
 
 The TPMG researchers gave a second reason for the switch: "the new vendor had direct integration within our EHR, allowing for improved workflows for both clinician users and evaluators of the ambient scribe's performance" [S7]. PHTI's report notes that Abridge is "a codevelopment partner with Epic" [S5], which *Fierce* calls a "health IT giant" [S3]. *Fierce* reported one more fact that did not appear in Kaiser's announcement: "Kaiser Permanente's venture arm also is one of Abridge's investors" [S3]. No source examined for this case discloses the financial terms of Kaiser's agreement with Abridge.
 
-The switch did not slow adoption. TPMG's researchers found that use of the scribe "was largely agnostic to the vendor selected." Of the 7,260 physicians who accessed one or both products, 3,182 did not adopt until the second product arrived, and 2,686 used both [S7]. Usage after the switch rose more steeply in its first 23 weeks than it had with the first vendor [S7]. The switch also limited the analysis: "Because of the transition between vendors, we were unable to directly match usage data across time periods" [S7].
+The switch did not slow adoption. TPMG's researchers found that use of the scribe "was largely agnostic to the vendor selected." Of the 7,260 physicians who accessed one or both products, 3,182 did not adopt until the second product arrived, and 2,686 used both [S7]. The switch also limited the analysis: "Because of the transition between vendors, we were unable to directly match usage data across time periods" [S7].
 
 ## VI. What Kaiser's Own Results Showed
 
@@ -80,7 +80,7 @@ The second trial, at an academic health system in Wisconsin and Illinois, tested
 
 ## VIII. The Decision Ahead
 
-By early 2026, the question facing Dr. Lee and TPMG's leaders was no longer whether physicians would use ambient AI. It was what to do next, and how to show it was worth it. The sources point to several paths, each with trade-offs; the framing is the case writer's.
+By early 2026, the question for TPMG was no longer whether physicians would use ambient AI. It was what to do next, and how to show it was worth it. For teaching purposes, this case frames that as a decision; no source documents a pending decision by Dr. Lee. The sources point to several paths, each with trade-offs.
 
 **Push adoption deeper.** TPMG's researchers argued that "strategies to promote additional engagement of nonusers and facilitate customization for individual users are likely to further enhance the benefits of AI scribes" [S7]. But they also reported "particular challenges in promoting adoption among departments with high levels of inpatient visits" [S7], and Dr. Lee herself asked how to obtain consent from a patient "potentially having some life or critical event happening" [S10].
 
@@ -88,7 +88,7 @@ By early 2026, the question facing Dr. Lee and TPMG's leaders was no longer whet
 
 **Turn time into capacity.** PHTI noted that health systems hoped scribes would create "capacity for more patient visits, or increasing the revenue captured per visit" [S5]. TPMG had said its goal was "not to reduce the duration of physician–patient visits" [S1], and Pearson observed "very little adoption" of that approach [S10]. More complete coding could raise revenue, and also the costs PHTI warned about [S5].
 
-Each path would play out against a 1.1% operating margin, a strike by more than 30,000 workers, undisclosed financial terms with a vendor Kaiser's own venture arm had invested in, and open questions about how well the tool served every patient [S1, S3, S7, S11, S12]. The organization still had to decide what it was buying, and for whom.
+Each path would play out against Kaiser and Risant's combined 2025 operating margin of 1.1% (context for decisions ahead, not for the 2023–24 rollout), a strike by more than 30,000 workers, undisclosed financial terms with a vendor Kaiser's own venture arm had invested in, and open questions about how well the tool served every patient [S1, S3, S7, S11, S12]. The organization still had to decide what it was buying, and for whom.
 
 ## Discussion Questions
 

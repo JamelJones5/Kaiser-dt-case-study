@@ -10,7 +10,7 @@
 
 This file collects the evidence behind the case: sixteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through November 2026, when Menlo Ventures reported on the scribe market; the protagonist's profiles were saved in December 2026.
 
-Three themes run through the material. First, **adoption was unusually fast**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent trials find reduced exhaustion [S8, S9] and PHTI finds financial return unproven [S5]. Third, **the vendor decision was not neutral**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3].
+Three themes run through the material. First, **adoption was unusually fast**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent trials find reduced exhaustion [S8, S9] and PHTI finds financial return unproven [S5]. Third, **the vendor decision raises governance questions**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3]; no source shows that the investment influenced the choice.
 
 **A note on who produced the evidence.** Nine of the sixteen sources were produced by Kaiser Permanente, its physicians and researchers, or the protagonist herself (marked COMPANY or self-reported below). They are good evidence of what Kaiser decided and why, but weaker evidence that the tool worked. Six are independent of Kaiser (marked INDEPENDENT), and one, an investor survey, is marked INTERESTED. Where the two groups disagree, or where a summary disagrees with its own underlying study, the differences are listed in Exhibit 5.
 
@@ -50,12 +50,12 @@ The main source for industry context, evidence on burnout and financial return, 
 *Producer:* INDEPENDENT (nonprofit evaluator). Disclosure: the taskforce included a Kaiser Permanente vice president of AI (Daniel Yang, MD), as well as vendors, including Abridge, and investors.
 
 **S15. Wright B, et al. "Analyst Note: Healthtech AI Scribes." PitchBook, October 1, 2025.**
-Local file: `reports/2025-10-01_PitchBook_Analyst-Note_Healthtech-AI-Scribes.pdf`
+https://files.pitchbook.com/website/files/pdf/Q4_2025_PitchBook_Analyst_Note_Healthtech_AI_Scribes_20233.pdf · Local file: `reports/2025-10-01_PitchBook_Analyst-Note_Healthtech-AI-Scribes.pdf`
 Market sizing, vendor funding and per-seat pricing for ambient scribes, and Epic's entry into the market.
 *Producer:* INDEPENDENT of Kaiser; written for investors.
 
 **S16. Menlo Ventures. "2026: The State of AI in Healthcare." November 16, 2026.**
-Local file: `reports/2026-11-16_Menlo-Ventures_State-of-AI-in-Healthcare-2026.pdf`
+https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_healthcare_ai_report-2026-113026.pdf · Local file: `reports/2026-11-16_Menlo-Ventures_State-of-AI-in-Healthcare-2026.pdf`
 Survey-based estimates of health care AI spending, including the ambient scribe market in 2025 and 2026 and the shift toward incumbent vendors.
 *Producer:* INTERESTED (venture capital firm; its portfolio includes a scribe vendor and Anthropic, maker of the AI assistant used for this case).
 
@@ -89,12 +89,12 @@ The protagonist's most direct account of the rollout, with PHTI's Caroline Pears
 *Producer:* COMPANY (Kaiser's own program). **The transcript is auto-generated and "edited for clarity" according to the page; it is not an exact record.**
 
 **S13. The Permanente Medical Group. "Kristine Lee, MD — Associate Executive Director." Official leadership biography (undated; saved December 15, 2026).**
-Local file: `transcripts/2026-12-15_TPMG-Leadership-Bio_Kristine-Lee.pdf`
+URL not recorded at time of saving · Local file: `transcripts/2026-12-15_TPMG-Leadership-Bio_Kristine-Lee.pdf`
 The protagonist's official background and current title.
 *Producer:* COMPANY.
 
 **S14. LinkedIn profile, "Kristine Lee, MD" (viewed December 15, 2026).**
-Local file: `transcripts/2026-12-15_LinkedIn-Profile_Kristine-Lee.pdf`
+URL not recorded at time of saving · Local file: `transcripts/2026-12-15_LinkedIn-Profile_Kristine-Lee.pdf`
 Self-reported, dated career history, including service on a CEO transition team (February–August 2023) and the start of her current role in August 2023. Used only to add dates to S13.
 *Producer:* self-reported by the subject; partial page.
 
@@ -114,7 +114,7 @@ An outside reading of S11, highlighting rising costs and a strike that began in 
 
 ## Exhibit 2: Key Quotations by Theme
 
-Every quotation below was checked word for word against the saved source file; the page given is the PDF page where the quotation begins. Quotations from S10 come from an auto-generated transcript that its publisher says was edited for clarity, so they reflect the published wording rather than an exact record of what was said. Bracketed notes are the compiler's, not the speaker's.
+Every quotation below was checked word for word against the saved source file by script, re-checked by an independent AI verification session with access to the sources, and spot-checked by the author; the page given is the PDF page where the quotation begins. Quotations from S10 come from an auto-generated transcript that its publisher says was edited for clarity, so they reflect the published wording rather than an exact record of what was said. Bracketed notes are the compiler's, not the speaker's.
 
 ### Theme A: Why adopt ambient AI at all?
 
@@ -246,7 +246,6 @@ Every figure below was matched against the text of its source file. Figures are 
 | Regional pilot period | October 16 – December 24, 2023 (10 weeks) | S1, p. 4 |
 | Physicians who used the tool in the pilot | 3,442 | S1, p. 6 |
 | Encounters assisted in the pilot | 303,266 | S1, p. 6 |
-| Physicians with 100 or more uses | 968 (top user: 1,210 encounters) | S1, p. 8 |
 | Training | 1-hour virtual webinar, delivered across 21 medical centers | S1, p. 4 |
 | Champions network | 21 physician champions, who recruited 200 local champions | S1, p. 6 |
 | Time to explain the tool and get patient consent | About 30 seconds | S1, p. 5 |
@@ -259,7 +258,6 @@ Every figure below was matched against the text of its source file. Figures are 
 |---|---|---|
 | Physicians who used an AI scribe | 7,260 | S7, p. 2 |
 | Encounters assisted | 2,576,627 | S7, p. 2 |
-| Physicians with 100 or more uses | 3,447 (top user: close to 7,000) | S7, p. 2 |
 | Share of all uses by the top third of users | 89% | S7, p. 4 |
 | Reduction in time in notes vs. nonusers | 0.7 min per note (high users); 0.15 min (low users) | S7, p. 5 |
 | Estimated total time saved in notes | 15,791 hours. The paper converts this to "roughly 1,794 8-hour working days," but 15,791 ÷ 8 ≈ 1,974; see Exhibit 5 | S7, pp. 1, 5 |
@@ -268,7 +266,6 @@ Every figure below was matched against the text of its source file. Figures are 
 | Physician survey | 102 responses (adult and family medicine) | S7, p. 7 |
 | Physicians reporting positive impact on visit interactions | 84% | S7, p. 7 |
 | Physicians reporting positive effect on work satisfaction | 82% | S7, p. 7 |
-| Physicians using it in every in-person visit / never used | 63% / 8% | S7, p. 7 |
 | Patient survey | 118 responses | S7, p. 8 |
 | Patients: doctor spent more time speaking with them | 39% (56% no effect) | S7, p. 8 |
 | Patients: doctor spent less time looking at the screen | 47% (51% no difference) | S7, p. 9 |
@@ -285,7 +282,6 @@ Every figure below was matched against the text of its source file. Figures are 
 | Rollout footprint | 40 hospitals; more than 600 medical offices; 8 states and the District of Columbia | S2, p. 1 |
 | Kaiser clinical staff | 24,600 physicians; 73,600 nurses | S3, p. 1 |
 | Kaiser membership at the time | 12.5 million | S2, p. 4 |
-| Abridge capability (vendor claim) | More than 14 languages; more than 50 specialties | S2, p. 3 |
 | Abridge funding, August 2024 | $212.5 million raised, including a $150 million Series C (February 2024) | S3, p. 1 |
 | Abridge funding, March 2025 | About $460 million total; latest a $250 million Series D (February 2025) | S5, p. 17 |
 | Financial terms of the Kaiser–Abridge relationship (price, license fees, or whether Kaiser pays per user) | **Not disclosed in any source.** S3 calls it a "partnership"; S4 refers to "an enterprise vendor" without naming it. Only the first, unnamed pilot vendor is described as licensed ("product access licenses," S1, p. 4). | S1, S3, S4 |
@@ -343,7 +339,6 @@ Every figure below was matched against the text of its source file. Figures are 
 | October 16, 2023 | Regional pilot goes live; licenses for 10,000 physicians and staff | S1, p. 4 |
 | December 24, 2023 | End of the 10-week pilot period: 3,442 physicians, 303,266 encounters | S1, pp. 4, 6 |
 | Early January 2024 | Scribe still limited to encounters spoken entirely in English, because of rules on certified medical interpretation | S1, p. 11 |
-| February 2024 | Abridge raises a $150 million Series C | S3, p. 1 |
 | February–March 2024 | Pilot results published in *NEJM Catalyst* (S6 dates it February 2024; the issue is dated March 2024) | S1, p. 1; S6, p. 6 |
 | 2024 (month not stated) | Kaiser switches scribe vendors, citing the move to all eight regions and the new vendor's direct EHR integration | S7, p. 10 |
 | August 14, 2024 | Kaiser announces Abridge's tool is available at 40 hospitals and more than 600 medical offices; Abridge to be the standard across Kaiser | S2, p. 1; S3, pp. 1, 3 |
@@ -399,8 +394,8 @@ This exhibit records where sources disagree with each other, where a claim could
 | 14 | Do the time savings change anything financially? | S1 states the goal was not to shorten visits (p. 12). PHTI and Pearson raise the opposite risk: more complete coding may raise billing (S5, p. 4; S10, p. 7). The Wisconsin trial (S9) found AI-assisted notes more accurately coded, as judged by professional coders (pp. 8, 30); it did not measure billing levels. |
 | 15 | Does the tool slightly increase other work? | S7 reports a small *increase* in in-basket time per appointment (p. 7). Kaiser's summary (S6) does not mention it. |
 | 16 | Does it work equally well for all patients? | Initially limited to English-only encounters (S1, p. 11). S7 says the authors are "still uncertain" about patients with disabilities and did not analyze results by demographic group (p. 13). |
-| 17 | Can Kaiser afford to keep investing? | 2025 operating margin was 1.1% (S11, p. 4); the CFO says investment returns have been used to "bridge the gap" in operating performance (S11, p. 3); more than 30,000 workers were on strike in early 2026 (S12, p. 2). |
+| 17 | Can Kaiser afford to keep investing? | Kaiser and Risant's combined 2025 operating margin was 1.1% (S11, p. 4); the CFO says investment returns have been used to "bridge the gap" in operating performance (S11, p. 3); more than 30,000 workers were on strike in early 2026 (S12, p. 2). |
 
 ---
 
-*Compiled with AI assistance (Claude, Anthropic). Every quotation and figure in Exhibits 2–5 was checked against the saved source files by script, and selected items were checked by hand by the author; see `ai-usage-log.md`.*
+*Compiled with AI assistance (Claude, Anthropic). Every quotation and figure in Exhibits 2–5 was checked against the saved source files by script, re-checked by an independent AI verification session (see `verification-report-2026-12-15.md`), and spot-checked by the author; see `ai-usage-log.md`.*

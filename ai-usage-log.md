@@ -269,3 +269,40 @@ This log records which AI tools were used, key prompts, where AI output was help
 - **Re-check after fixes:** script matched every quotation against the sources: Main Case 66/66, Supplement 12/12, Additional Sources all (only article titles and labels unmatched, as expected).
 - Added a **Resolution** table to verification-report-2026-12-15.md showing how each finding was handled. Regenerated the draft PDFs (Case 7 pp., Supplement 5 pp., Additional Sources 17 pp.).
 
+
+## Second external review (another AI app), 3:19 PM ET
+
+- **Prompt:** I reviewed the second draft (post-verification PDFs) in a different AI app and gave Claude its outputs: a 28-item "Independent Verification and Correction Log" plus REVIEWED versions of all three PDFs. I asked whether it found anything we missed, to log it, and whether revisions are needed.
+- **Important limit of that review:** it did **not** have the 16 source files, only our three PDFs, so it could not check any quote or figure against a source. Many of its "Unverified" labels mean "I couldn't see the source," not "this is wrong." Our earlier independent session did have the sources and confirmed, for example, the VA $776M (S16), pricing (S15), FHIR/Epic (S9) and vendor funding (S5/S15).
+- **Already caught by us before this review (12 items):** 02 the 1,794-days arithmetic error; 03 84% vs 88%; 04 81% vs 47%; 05 turnover attributed to Dr. Lee and labeled unverified; 06 95% acceptance labeled unverified; 07 Nabla attributed to Fierce; 09 2-week pilot vs "34 or four weeks"; 18 nonrandom adoption and baseline differences; 19 coding accuracy, not higher billing; 23 "available," not in use; 24 two-hours calculation labeled with caveats; 26 UCLA release as a secondary summary. Items 27 (combined Kaiser/Risant financials) and 28 (AI disclosure; the log exists) were also already handled.
+- **New or sharper points we had not fully addressed (11 items):**
+  - 01/20: the draft box still says an independent verification pass is "in progress" (it's done), and the "checked word for word" claim should say who checked (script + independent session + me).
+  - 08: the 2025 margin (Kaiser + Risant combined) should be clearly framed as context for the *next* decision, not the 2023–24 one.
+  - 11: the Additional Sources summary says "the vendor decision was not neutral," which implies the investment influenced the choice. No source shows that.
+  - 12: $250B (PHTI) and $266B (PitchBook, citing a 2019 study) are different estimates, not two measurements of the same thing.
+  - 14: the 43% figure is surveyed payers saying provider documentation and coding AI raised their 2026 medical cost *trend*, not ambient scribes alone and not proof of cause.
+  - 15: PitchBook's "$1,600 per seat in 2020 → $600 in 2023" doesn't state the period (per month or per year).
+  - 16: the VA $776M figure comes only from Menlo; contract details (ceiling vs. award) are unknown.
+  - 17: vendor funding figures need as-of dates.
+  - 21: S15/S16 bibliography entries lack URLs; S13/S14 have no URLs recorded.
+  - 22: Section VIII's "question facing Dr. Lee" should be clearly marked as a teaching-case framing, not a documented decision.
+  - 25: the FHIR/Epic connection describes Wisconsin's setup, not necessarily Kaiser's.
+- **Item 10 (prefer "accessed" for 7,260):** Section I keeps "used," because that is the source's own wording on S7 p. 2; Section V and Exhibit 5 already note the "accessed" wording. Logged as a judgment call.
+
+- **I approved all 11 revisions** from the second review. I didn't have URLs for Dr. Lee's bio or LinkedIn, so those entries now say "URL not recorded at time of saving."
+- **Revisions made:**
+  1. Draft box on all PDFs now says the independent verification was completed and its findings, plus this second review's, were corrected; Exhibit 2 intro and the Additional Sources footer now say who checked quotes (script, independent AI session with sources, and me).
+  2. Additional Sources summary: "the vendor decision was not neutral" → "the vendor decision raises governance questions ... no source shows that the investment influenced the choice." (Implied a motive no source supports.)
+  3. Main Case §VIII: now states that framing it as a decision is for teaching purposes and that no source documents a pending decision by Dr. Lee.
+  4. The 1.1% margin is now described as Kaiser and Risant's **combined** 2025 margin (§I, §VIII, Exhibit 5C #17), and §VIII says it is context for decisions ahead, not for the 2023–24 rollout.
+  5. Supplement: $266B described as a separate 2019 estimate from a different study.
+  6. Supplement: 43% = surveyed payers reporting a higher 2026 medical cost trend from provider documentation and coding AI (not scribes alone).
+  7. Supplement: PitchBook's $1,600 → $600 per seat now notes the period isn't stated.
+  8. Supplement: VA $776M contract attributed to Menlo Ventures; its terms not examined.
+  9. Supplement vendor table: funding labeled "as reported; PHTI figures as of March 2025."
+  10. Bibliography: URLs added for S15 (PitchBook) and S16 (Menlo).
+  11. Supplement: Epic/FHIR connection labeled as Wisconsin's setup; Kaiser's integration details not public.
+- To make room, Claude removed two Main Case sentences of secondary detail and five unused Additional Sources rows (none cited elsewhere). Word counts: Main Case ~2,950, Supplement ~1,340, Additional Sources ~4,880.
+- Saved the second review's correction log in the repository as second-ai-review-2026-12-15.pdf. Regenerated the draft PDFs. Script re-check: all quotations still match the sources.
+- *Lesson:* two different AI reviewers caught different things. The one **with** the sources caught factual errors (including the source's own arithmetic error); the one **without** the sources caught framing and implication problems (e.g., "not neutral," "the question facing Dr. Lee"). Both were useful, and neither alone was enough.
+
