@@ -12,7 +12,7 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Setup Complete — Ready for Source Collection
+**Phase**: Sources assessed GREEN — ready to write Additional Sources
 
 **Documents** (required per case-config.yaml):
 - [ ] Additional Sources — not started (target ~4,000 words; assignment range 3,000–5,000)
@@ -22,8 +22,8 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Source Quality
 
-**Source Registry**: Not yet populated (run add-sources)
-**Last Assessment**: None
+**Source Registry**: 12 sources (11 T1, 1 T2); 5 independent (42%)
+**Last Assessment**: 2026-12-15 — GREEN. Webinar transcript PDF still truncated (T2).
 
 ## Verification Debt
 
