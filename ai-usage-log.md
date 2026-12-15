@@ -230,3 +230,10 @@ This log records which AI tools were used, key prompts, where AI output was help
   - Final script check: all quotations found in the sources.
 - Updated the **Additional Sources** document with S15 and S16 (bibliography entries, 6 new data rows, and a discrepancy row for the two investment totals). To stay under 5,000 words, Claude shortened bibliography descriptions only; no quotes, figures or entries removed. Now ~4,890 words (close to the 5,000 cap; little room left for the export disclaimer).
 
+- **Prompt:** "can you set up a fresh session, as well as exporting all three documents so I can print and share to others for revising?"
+- **Independent verification started:** Claude launched a separate AI session that did not write the documents. It received copies of the three documents and all 16 source PDFs, with the assignment's verification brief ("check every factual claim ... flag any quotes or statistics you cannot trace ... identify anything that may be AI-generated rather than sourced"), and was told to report but not edit. Results pending.
+- **Draft PDFs exported** to exports/: Main Case (7 pages), Technical Supplement (4 pages), Additional Sources (17 pages). Each has a red "DRAFT FOR REVIEW — AI-Assisted Case Study" box at the top (per the starter kit's draft-disclaimer option), an "About This Case" footer naming the course, author, starter kit v4.5.0 and Claude as assistant, and page numbers. Claude checked rendered pages visually and fixed two layout problems (text too small in the first export tool; header lines running together).
+  - *Caught while checking the export:* the Additional Sources summary still said "fourteen" sources and "Five ... independent" after S15–S16 were added; corrected to sixteen, six independent and one INTERESTED. It also said adoption was "unusually fast and voluntary"; no source in the set says "voluntary," so the word was removed.
+  - Note: the independent verifier was given the documents just before these two fixes.
+  - These are **draft** PDFs for reviewers. The final submission PDFs still need the final disclaimer (after verification) and the Canvas file names.
+
