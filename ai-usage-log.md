@@ -32,6 +32,10 @@ This log records which AI tools were used, key prompts, where AI output was help
 - Claude ran web searches to build a source shopping list (interviews, research, news, financials, industry report). I will save each one as a PDF into sources/.
   - *Caught early:* Dr. Lee's title differs across sources ("associate executive director of virtual medicine, technology and innovation" on AMA/podcast pages vs. "associate executive director and chief transformation officer" on permanente.org). Need to use the title from the most recent dated source in the case.
 
+### Closing entry — Session 1 (added retroactively on Dec 15)
+
+**Completed:** Repository created and cloned; Claude connected to the folder; case configured (Kaiser Permanente, AI scribe rollout, Dr. Kristine Lee); first commit pushed; source shopping list prepared.
+**Next:** Save sources as PDFs, then register and assess them.
 
 ## Session 2 — Tuesday, December 15, 2026, ~10:40 AM ET
 
@@ -60,4 +64,32 @@ This log records which AI tools were used, key prompts, where AI output was help
 - Re-assessment: independent sources now 5 of 12 (42%), above the kit's 1/3 threshold — **GREEN, ready to write**, with caveats: Dr. Lee's own words come mainly from an edited webinar transcript, so direct quotes of her must be handled carefully.
 
 - Asked Claude to get the full webinar transcript. Claude's shell could not reach the website (network blocked), so it opened the page in the built-in browser, confirmed the transcript is complete there (~7,100 words, ending with Dr. Parodi's closing remarks), and saved the full text as a .txt file with a header noting the source URL, date and "EDITED" status. The file downloaded to my computer's Downloads folder; I need to move it into sources/transcripts myself.
+- I moved a file from Downloads into sources/transcripts and committed + pushed ("Added and registered 12 sources plus webinar transcript", 11:11 AM).
+
+### Closing entry — Session 2 (added at the start of Session 3)
+
+**Completed:** 12 sources collected, checked for completeness, organized and registered; source gate moved from RED (1 independent source) to GREEN (5 of 12 independent); key conflict-of-interest finding (KP venture arm invested in Abridge); work committed and pushed.
+**Next:** Read READING_A_CASE.md, then write the Additional Sources document.
+
+---
+
+## Session 3 — Tuesday, December 15, 2026, 12:06 PM ET
+
+**Where we left off:** Sources were collected, registered and rated GREEN, and everything was committed and pushed to GitHub.
+
+**Plan for today:** Confirm the log is complete, fix any loose ends in sources/, then write Document 1 (Additional Sources) section by section, with me spot-checking figures and quotes against the PDFs.
+
+**Key prompt used:** the assignment's running-log prompt ("Please open ai-usage-log.md and add a new entry for today's session...").
+
+### Actions
+
+- Read READING_A_CASE.md (required reading before drafting).
+- Asked Claude to retrace all work from Sessions 1 and 2. Claude re-read this log and the git history (3 commits) and checked the sources/ folder against the registry.
+  - *Caught by Claude:* the file I dragged into sources/transcripts was **not** the webinar transcript. It was a second copy of the PHTI report (the original publisher PDF from Downloads). The webinar .txt file is not in the repository, and it went into the last commit under the wrong label.
+  - *Fix:* Claude kept the publisher's original PHTI PDF as the registered copy in sources/reports (cleaner than my printed version) and moved the printed copy to sources/_to_delete/ for me to delete.
+
+- I found and shared a file I thought was the transcript (2025-12-12_Permanente-Live-Webinar_Lee-Pearson.pdf). Claude read it: it is the **re-saved webinar PDF already in the repo**, not the full-text .txt. Lines are still cut off at the right margin on every page of the transcript (e.g., Dr. Lee's answers about the pilot and turnover end mid-sentence). The .txt download most likely never reached my computer — the built-in browser probably blocked it.
+  - *Fix chosen:* re-save the page from Safari's Reader view, which wraps the text to the page width so nothing is cut off.
+
+- Saved the webinar from Safari Reader view as 2025-12-12_Permanente-Live-Webinar-Transcript.pdf. Claude verified it: 20 pages, ~7,120 words (matches the ~7,110 words Claude counted on the live web page), lines no longer cut off, and it ends with the host's full closing remarks. Registered as T1 (still EDITED status); moved the cut-off copy to sources/_to_delete/. All 12 sources are now complete.
 
