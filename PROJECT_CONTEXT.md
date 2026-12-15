@@ -12,10 +12,10 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Sources assessed GREEN — ready to write Additional Sources
+**Phase**: Additional Sources drafted — next: Main Case
 
 **Documents** (required per case-config.yaml):
-- [ ] Additional Sources — not started (target ~4,000 words; assignment range 3,000–5,000)
+- [x] Additional Sources — drafted 2026-12-15, ~4,760 words (case-study/Kaiser_Permanente_Additional_Sources.md)
 - [ ] Main Case — not started (target ~2,500 words; range 1,500–3,000)
 - [ ] Supplement — not started (target ~1,200 words; range 500–1,500)
 - Teaching Note — optional for this assignment; not being written

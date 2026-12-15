@@ -93,3 +93,68 @@ This log records which AI tools were used, key prompts, where AI output was help
 
 - Saved the webinar from Safari Reader view as 2025-12-12_Permanente-Live-Webinar-Transcript.pdf. Claude verified it: 20 pages, ~7,120 words (matches the ~7,110 words Claude counted on the live web page), lines no longer cut off, and it ends with the host's full closing remarks. Registered as T1 (still EDITED status); moved the cut-off copy to sources/_to_delete/. All 12 sources are now complete.
 
+- **Prompt (from assignment):** "Please help me write the Additional Sources document. Start by reviewing what's in sources/ and then compile the key material into a structured bibliography with excerpts and a timeline of significant events."
+- Claude extracted the text of all 12 sources (~52,000 words) and read the key passages before proposing anything.
+  - *Major finding:* Kaiser **switched vendors**. The Oct 2023 Northern California pilot used a different vendor (Fierce Healthcare identifies it as Nabla); in Aug 2024 Kaiser chose **Abridge** as the enterprise-wide standard. The 2025 paper gives two reasons: the decision to expand to all 8 regions, and Abridge's direct integration with the EHR. KP's venture arm is also an Abridge investor (Fierce).
+  - *Major finding:* The independent Wisconsin randomized trial tested **the same vendor (Abridge)**, and found less exhaustion but no significant gain in professional fulfillment, plus higher diagnostic billing codes.
+  - *Discrepancy caught:* the Kaiser Division of Research summary says **88%** of physicians reported a positive impact on visit interactions; the NEJM Catalyst paper it summarizes says **84%**. Use the paper.
+  - *Discrepancy caught:* time saved is reported three ways: 15,791 hours (paper), "nearly 16,000" (KP summary), "15,000 hours" (AMA headline).
+  - *Discrepancy caught:* Dr. Lee (webinar) recalls a pilot of "3 or 4 weeks"; the 2024 paper says a **2-week** limited pilot with 47 physicians starting Aug 14, 2023, followed by the 10-week regional pilot.
+  - *Discrepancy caught:* the PHTI industry report repeats Kaiser's "81% of patients said the doctor looked at the screen less" without noting it came from only 21 patient surveys at one clinic; Kaiser's larger 1-year survey (118 patients) found 47%.
+  - *Internal inconsistency caught:* the 2025 paper's text says 102 physician survey responses, but its Figure 6 is labeled N=67.
+  - *Unverified claim flagged:* Dr. Lee says physician voluntary turnover fell to pre-pandemic levels, but no source gives turnover data. Can only be reported as her claim.
+
+- I asked Claude to show me exactly where the 102 and 67 figures appear. Claude pointed to page 7 (text: "Based on 102 responses from physicians...", with weekly-use percentages citing Figure 6) and page 10 (Figure 6, labeled "N=67"; the figure also shows 65% for 5+ days where the text says 66%). I checked both pages in the PDF myself.
+  - *Claude's correction to its own framing:* this may not be an error. One possible explanation is that only 67 of the 102 respondents answered the weekly-use question. The paper doesn't say. Treat it as an unexplained inconsistency, not a mistake by the authors.
+
+- I asked where the 81% and 47% come from. Claude traced both:
+  - **81%**: 2024 NEJM Catalyst paper, PDF pages 8–9 — from "a sample of 21 patient surveys from a single clinic site" (preliminary data, 10-week pilot, first vendor). The PHTI report repeats the 81% on PDF pages 24 and 27 without mentioning the sample size.
+  - **47%**: 2025 NEJM Catalyst paper, PDF pages 8–9 — from 118 patient responses after the one-year rollout (51% saw no difference). The Kaiser Division of Research summary repeats it.
+  - *Claude's caveat:* these are two different surveys (different time, sites, size, and possibly vendor), so the drop from 81% to 47% is not a measured decline. The lesson is that a small, early number got repeated by an outside report without its context.
+
+- I asked which summary says 88%. Claude traced it: the **Kaiser Division of Research article** ("AI-assisted notetaking gains steady support...", Jan Greene, April 1, 2025), PDF page 5: "Survey respondents overwhelmingly (88%) said AI scribes had a positive impact on their visit interactions." The paper it summarizes (2025 NEJM Catalyst) says **84%** on PDF page 7 (text) and page 6 (pull quote). Same survey, same question, different number.
+  - *Clarification:* it's not an "88% improvement" — it's the share of surveyed physicians who said the scribe had a positive impact. Claude checked one possible explanation (excluding the 8% who never used it) and it doesn't produce 88% either (84 ÷ 92 ≈ 91%). Unexplained; use the paper's 84%.
+
+- Approved Claude's outline (Summary; Exhibit 1 Bibliography; 2 Quotes by theme; 3 Data points; 4 Timeline; 5 Discrepancies). Claude drafted **Summary + Exhibit 1 (Bibliography)**, ~1,520 words, saved to case-study/Kaiser_Permanente_Additional_Sources.md. Sources renumbered S1–S12 in date order, each with link, date, description, producer (COMPANY vs INDEPENDENT) and local file.
+  - *For me to check:* links open; dates match the PDFs; the 7 COMPANY / 5 INDEPENDENT count.
+
+- I confirmed the rule: **do not put words in anyone's mouth** — quote sources exactly, and where wording is ambiguous (e.g., the Wisconsin trial's "improved" billing codes) use the authors' own word.
+- Claude drafted **Exhibit 2: Key quotations by theme** (~1,150 words; 6 themes: why adopt, rollout, accuracy/safety, vendor choice, ROI, patients/consent). Before writing, Claude ran a script that checked every planned quotation word for word against the extracted source text and found the PDF page for each. After saving, it re-checked the quotations as written in the document file.
+  - Speaker attributions checked: e.g., "ROI to whom?" is Caroline Pearson (PHTI), not Dr. Lee; the venture-arm line is the Fierce reporter's statement, not Kaiser's.
+  - Dr. Lee's turnover claim is quoted but labeled as unverified.
+
+- I spot-checked 3 quotes from Exhibit 2 against the PDFs myself ("sitting on a gold mine" — webinar p. 6; "not passive acceptance" — UCLA p. 4; "not the permanent vendor" — AMA podcast p. 2). **All three matched.**
+- Claude drafted **Exhibit 3: Data points** (5 tables: pilot, first year, enterprise rollout/vendor, industry and independent trials, financials). Before writing, Claude matched **73 figures** word for word against the source text (73 of 73 found) and recorded the PDF page for each.
+  - Claude corrected two of its own labels before saving so they matched the sources' wording (the unadjusted note-time figures are from the primary-care analysis; PHTI's "24–36 months" refers to experts expecting scribes to "largely penetrate the ambulatory market").
+  - *Gap noted:* no source discloses what Kaiser pays Abridge, or Kaiser's total spending on AI scribes. The 2025 financials also include Risant Health, a larger organization than the one that adopted the scribe.
+  - Length: Exhibit 3 ran ~1,400 words vs ~600 planned. Kept, because the starter kit says the evidence file should not be cut to hit a number. Document total so far ~4,070 words (assignment range 3,000–5,000).
+
+- I asked where 7,260 physicians and 2,576,627 encounters come from. Claude traced both to the 2025 NEJM Catalyst paper (S7), PDF page 2, "Growth in AI Scribe Usage" (63 weeks, Oct 16, 2023 – Dec 28, 2024). 7,260 also appears on PDF page 10; the Kaiser summary (S6) repeats both numbers.
+  - *Wording nuance caught:* page 2 says the scribes "have been used by 7,260 TPMG physicians"; page 10 says 7,260 physicians "accessed one or both" products. "Used" vs. "accessed" may not mean the same thing. Exhibit 3 follows page 2's wording; flag for Exhibit 5.
+
+- I asked which source gave the rollout footprint (40 hospitals, 600+ medical offices, 8 states + DC). Claude traced it to Kaiser's Aug 14, 2024 press release (S2), PDF page 1. Fierce Healthcare (S3, p. 1) repeats it, but attributes it to Kaiser ("the organization announced"), so it is **not independent confirmation**.
+  - *Nuance:* the press release says the tool is "now available" at those sites — that shows availability, not that every site was using it. The 55 hospitals in the 2025 financials (S11) is a different count that includes Risant Health's systems.
+
+- I asked: **how do we know Kaiser is even paying Abridge?** Claude searched all the Kaiser and vendor sources for contract, license, purchase, payment, cost and price language. Result: **no source says Kaiser pays Abridge or gives any financial terms.**
+  - What the sources do say: Fierce calls it Abridge's "largest partnership to date" and says Abridge "will be the standard AI-based tool" (S3, p. 1); Hoberman calls it an "enterprise vendor" (S4, p. 2); only the first, unnamed pilot vendor is described as licensed ("product access licenses," "contracting process," S1, pp. 4, 6). Kaiser's venture arm is also an Abridge investor (S3), so money may flow in both directions.
+  - In the webinar (S10, p. 7), the host said "no project goes without financial consideration"; Dr. Lee's answer covered product changes and turnover and gave no cost figures. (Recorded as a fact about the answer, not an accusation of avoiding the question.)
+  - *Correction made:* Exhibit 3 had a row titled "Price Kaiser pays Abridge," which assumed a payment no source states. Claude retitled it "Financial terms of the Kaiser–Abridge relationship — not disclosed" and listed what each source does say. The case should describe Abridge as the vendor Kaiser "chose" or "partnered with," not one it "pays," unless a source is found.
+
+- I asked where the −0.44 work-exhaustion figure appears. Claude traced it in the Wisconsin trial (S9) to PDF page 2 (abstract), page 24 (results) and page 30 (discussion). Claude also flagged that a different "0.44" on page 10 is unrelated (a planned effect size used to size the study), so it shouldn't be confused with the result. Page 10 also explains why the fulfillment result (P=0.04) is called "not significant": the trial used a stricter cutoff (0.025) for each of its two main outcomes.
+
+- Claude drafted **Exhibit 4: Timeline** (25 dated events, 2018 to Feb 2026) and **Exhibit 5: Discrepancies, unverified claims and open questions** (17 items: 7 where sources disagree, 4 unverified claims, 6 open questions such as the undisclosed Abridge terms, Kaiser's investment in Abridge, billing effects, the in-basket increase that Kaiser's summary leaves out, equity gaps, and affordability). Every new date and quoted phrase was checked against the sources by script before and after saving.
+- **Length check:** the full document came to ~4,960 words (counting text only), right at the 5,000-word cap, with no room for the AI disclaimer that gets added at export. Claude shortened the Exhibit 1 descriptions (~200 words); no quotes, figures or entries were removed. **Final: ~4,760 words.**
+- **Additional Sources document complete (draft):** case-study/Kaiser_Permanente_Additional_Sources.md.
+
+### Closing entry — Session 3 (draft; Claude to update if we keep going)
+
+**Completed:** Fixed the webinar transcript and PHTI file mix-up; traced and confirmed key figures myself (102 vs N=67, 81% vs 47%, 88% vs 84%, 7,260, the rollout footprint, −0.44, whether Kaiser pays Abridge); wrote the full Additional Sources document (~4,760 words) with every quotation and figure checked against the sources.
+**Next:** Commit to GitHub; then write the Main Case, starting with 2–3 opening-scene options built around the 2024 vendor decision and the tension between physician benefit and unproven financial return.
+
+
+## Session 3 (continued) — Main Case, ~1:55 PM ET
+
+- Approved the Additional Sources document. **Prompt (from assignment):** "Please help me write the Main Case. Before you start, offer me 2–3 options for the opening scene — I want a moment of decision or tension, not a company history summary. Then write section by section, pausing after each section for my feedback before continuing."
+- Claude re-read the kit's Main Case guidance and the example case, then proposed 3 opening scenes, each tied to a dated event in the sources rather than an invented scene.
+  - *Gap flagged by Claude:* the assignment requires the protagonist's background, but the sources say little about Dr. Lee beyond her titles and that she is an internal medicine physician at San Francisco Medical Center (S1). An official bio is needed.
+
