@@ -8,13 +8,13 @@
 
 ## Summary of the Evidence
 
-This file collects the evidence behind the case: twelve sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through February 2026, when Kaiser reported its 2025 financial results.
+This file collects the evidence behind the case: fourteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through February 2026, when Kaiser reported its 2025 financial results.
 
 Three themes run through the material. First, **adoption was unusually fast and voluntary**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent work finds reduced exhaustion but limited or unproven financial return [S5, S8, S9]. Third, **the vendor decision was not neutral**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3].
 
-**A note on who produced the evidence.** Seven of the twelve sources were produced by Kaiser Permanente or its own physicians and researchers (marked COMPANY below). They are good evidence of what Kaiser decided and why, but weaker evidence that the tool worked. Five sources are independent of Kaiser (marked INDEPENDENT). Where the two groups disagree, or where a summary disagrees with its own underlying study, the differences are listed in Exhibit 5.
+**A note on who produced the evidence.** Nine of the fourteen sources were produced by Kaiser Permanente, its physicians and researchers, or the protagonist herself (marked COMPANY or self-reported below). They are good evidence of what Kaiser decided and why, but weaker evidence that the tool worked. Five sources are independent of Kaiser (marked INDEPENDENT). Where the two groups disagree, or where a summary disagrees with its own underlying study, the differences are listed in Exhibit 5.
 
-**Conventions.** Sources are numbered S1–S12 in date order. "PDF p." refers to the page counter in the saved PDF in the case repository. Quotations from S10 come from a transcript its publisher describes as auto-generated and edited for clarity; they are presented as the speaker's words as published, not as an exact record.
+**Conventions.** Sources S1–S12 are numbered in date order; S13–S14, the protagonist's profiles, were added later. "PDF p." refers to the page counter in the saved PDF in the case repository. Quotations from S10 come from a transcript its publisher describes as auto-generated and edited for clarity; they are presented as the speaker's words as published, not as an exact record.
 
 ---
 
@@ -66,7 +66,7 @@ https://about.kaiserpermanente.org/news/press-release-archive/kaiser-permanente-
 The financial base for the case, with statements from CEO Greg A. Adams and CFO Kathy Lancaster.
 *Producer:* COMPANY.
 
-### Interviews and transcripts
+### Interviews, transcripts and profiles
 
 **S4. AMA Update podcast. "AI scribes for clinicians: How ambient listening in medicine works and future AI use cases." American Medical Association, January 6, 2025.**
 https://www.ama-assn.org/practice-management/digital-health/ai-scribes-clinicians-how-ambient-listening-medicine-works-and-0 · Local file: `transcripts/2025-01-06_AMA-Update-Podcast_Hoberman.pdf`
@@ -77,6 +77,16 @@ Interview with Brian Hoberman, MD, chief information officer of The Permanente F
 https://permanente.org/watch-digital-health-and-al-webinar/ · Local file: `transcripts/2025-12-12_Permanente-Live-Webinar-Transcript.pdf`
 The protagonist's most direct account of why and how TPMG adopted the tool, with claimed effects on turnover and recruiting. Host: Stephen Parodi, MD. Second guest: Caroline Pearson, executive director of PHTI.
 *Producer:* COMPANY (Kaiser's own program). **The transcript is auto-generated and "edited for clarity" according to the page; it is not an exact record.**
+
+**S13. The Permanente Medical Group. "Kristine Lee, MD — Associate Executive Director." Official leadership biography (undated; saved December 15, 2026).**
+Local file: `transcripts/2026-12-15_TPMG-Leadership-Bio_Kristine-Lee.pdf`
+The protagonist's official background: education, residency, and TPMG leadership roles since 2008, and her current title of Associate Executive Director and Chief Transformation Officer.
+*Producer:* COMPANY.
+
+**S14. LinkedIn profile, "Kristine Lee, MD" (viewed December 15, 2026).**
+Local file: `transcripts/2026-12-15_LinkedIn-Profile_Kristine-Lee.pdf`
+Self-reported, dated career history, including service on a CEO transition team (February–August 2023) and the start of her current role in August 2023. Used only to add dates to S13.
+*Producer:* self-reported by the subject; partial page.
 
 ### Independent news and analysis
 
@@ -358,7 +368,7 @@ This exhibit records where sources disagree with each other, where a claim could
 | 4 | Size of the physician survey | "Based on 102 responses" (S7, p. 7) | Figure 6 labeled "N=67"; also shows 65% vs. 66% in the text (S7, p. 10) | Use "102 responses" for the survey. Avoid the weekly-use percentages, or note the gap. Possibly only 67 answered that question; the paper does not say. |
 | 5 | What the 7,260 physicians did | "used by 7,260 TPMG physicians" (S7, p. 2) | "7,260 unique physicians accessed one or both AI scribe products" (S7, p. 10) | Use "used" with care; "accessed" may include light or one-time use. |
 | 6 | Time saved | 15,791 hours (S7, p. 5) | "nearly 16,000 hours" (S6, p. 1) | Use 15,791 (S6 rounds). |
-| 7 | Dr. Lee's title | "Associate Executive Director of Virtual Medicine" (S1, p. 14); "...of Virtual Medicine and Internal Medicine Physician" (S7, p. 14); "associate executive director of virtual medicine and technology" (S6, p. 2) | "Associate Executive Director, Technology, Innovation, Virtual & Desktop Medicine, and the Virtual Medical Center" (S10, p. 2, December 2025) | Use the most recent (S10), and note her title at the time of each event where it matters. |
+| 7 | Dr. Lee's title | "Associate Executive Director of Virtual Medicine" (S1, p. 14); "...of Virtual Medicine and Internal Medicine Physician" (S7, p. 14); "associate executive director of virtual medicine and technology" (S6, p. 2) | "Associate Executive Director, Technology, Innovation, Virtual & Desktop Medicine, and the Virtual Medical Center" (S10, p. 2, December 2025) | Her official bio (S13) gives the current title: Associate Executive Director and Chief Transformation Officer. Use that, and note her title at the time of each event where it matters. |
 
 ### 5B. Claims that could not be confirmed from the sources
 

@@ -14,4 +14,16 @@
 #     status: unverified
 #     date_added: "2026-02-23"
 last_updated: "2026-12-14"
-items: []
+items:
+  - claim: "Physician voluntary turnover fell to pre-pandemic levels"
+    document: "Main Case, Section I"
+    source_needed: "TPMG or Kaiser turnover data"
+    status: flagged
+    note: "Quoted as Dr. Lee's statement (S10); case states no source provides turnover data."
+    date_added: "2026-12-15"
+  - claim: "About two hours saved per physician per year"
+    document: "Main Case, Section VI"
+    source_needed: "None; case writer's arithmetic (15,791 hours / 7,260 physicians)"
+    status: flagged
+    note: "Labeled in text as case writer's calculation with caveats."
+    date_added: "2026-12-15"

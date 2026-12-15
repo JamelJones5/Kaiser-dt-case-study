@@ -158,3 +158,59 @@ This log records which AI tools were used, key prompts, where AI output was help
 - Claude re-read the kit's Main Case guidance and the example case, then proposed 3 opening scenes, each tied to a dated event in the sources rather than an invented scene.
   - *Gap flagged by Claude:* the assignment requires the protagonist's background, but the sources say little about Dr. Lee beyond her titles and that she is an internal medicine physician at San Francisco Medical Center (S1). An official bio is needed.
 
+- Saved Dr. Lee's official TPMG bio and her LinkedIn profile. Claude registered them as **S13** (TPMG bio, COMPANY) and **S14** (LinkedIn, self-reported, partial) and added both to the Additional Sources bibliography (now ~4,880 words).
+  - *Found in the bio:* her current title is **Associate Executive Director and Chief Transformation Officer** (resolves the title question in Exhibit 5). Career: joined TPMG San Francisco in 2008; early role leading data quality, coding and Medicare (2010); chief of Adult and Family Medicine (2016); regional medical director for desktop medicine (2021); MD from University of Hawaii.
+  - *Small mismatch:* the bio says she joined TPMG in 2008 and led coding work from 2010; LinkedIn (self-reported) lists her internal medicine role from June 2005 (when her residency began) and a coding role from 2009.
+  - *Useful date (self-reported):* LinkedIn says she started her current role in **August 2023**, the same month the 2-week pilot began (S1).
+- Chose **Option 1** ("ROI to whom?", Dec 2025 webinar) for the opening; asked Claude to work Options 2 (the "gold mine" go-live) and 3 (the 2024 vendor switch) into later sections with source references.
+- Claude drafted **Section I** (~400 words) plus a sourcing note at the top of the case. Before saving, Claude caught and fixed its own problems:
+  - It had written that Pearson was "seated beside" Dr. Lee, a made-up physical detail for an online webinar. Changed to "joining her on the webinar."
+  - It had written that no source discloses "what Kaiser pays," which brought back the unsupported assumption I had flagged earlier. Changed to "the financial terms of the technology."
+  - It had called it "one of the largest rollouts in U.S. health care" without a source. Replaced with the sourced fact (10,000 licenses in October 2023, S1).
+  - Every quotation in Section I was then checked against the source files by script.
+
+- Approved Section I ("as long as all the mistakes and corrections have been logged").
+- Claude drafted **Sections II (Kaiser and TPMG) and III (The documentation problem)**, ~450 words. Before saving, Claude removed three of its own sentences that had no source:
+  - "Because the integrated model joins insurer and provider, a tool ... could affect costs, revenues and quality at the same time." This was Claude's own analysis, not from a source. Removed.
+  - "Human scribes, common at some health systems..." No source for "common at some." Removed.
+  - "Dictation still required the physician to compose the note." Unsourced characterization. Replaced with S1's own description of what ambient AI does.
+  - Also softened "financially thin" to "operates on narrow margins" (the 1.1% figure is sourced; the adjective is the case writer's).
+  - All 8 quotations in Sections II–III were checked against the source files by script.
+
+- I asked where Kaiser calls itself the "nation's largest nonprofit." Claude traced it to Kaiser's Aug 14, 2024 press release (S2), PDF page 1, opening line ("Kaiser Permanente, the nation's largest nonprofit, integrated health care provider..."). It is Kaiser's self-description; no independent source in the set confirms it, which is why the case says Kaiser "describes itself" that way. Kaiser's own 2026 financial release (S11) uses milder wording ("one of America's leading health care providers").
+
+- I asked where the $127.7 billion operating revenue comes from. Claude traced it to Kaiser's Feb 6, 2026 results release (S11): stated in the text on PDF page 2 (Claude first logged this as page 1, then corrected it after checking) and as $127,686 million in the summary table on PDF page 4 (rounds to $127.7B). HealthLeaders (S12) repeats it. Note: the figure combines Kaiser and Risant Health (Geisinger, Cone Health), not Kaiser alone.
+
+- Claude drafted **Section IV (Kristine Lee and the pilot)**, ~470 words, using Option 2 material (S10) checked against the published study (S1) and her bio (S13/S14). Corrections Claude made before saving:
+  - Removed a second Lee quotation that contained a transcript error ("people who would were going to be resistant") rather than reprinting the error or silently fixing it inside quotation marks.
+  - Her account of "a brief pilot" can't be matched exactly to the study's two phases (2-week test vs. 10-week regional pilot), so the case says "describing the first pilot" and adds a note that her recollection of its length differs from the study's two weeks.
+  - Replaced three framing sentences of Claude's own ("The push for ambient AI came from the top," "The results persuaded the team to move fast," "Dr. Lee credits peers more than plans") with wording tied to what the sources say.
+  - "Early 2023" changed to "February to August 2023" to match LinkedIn exactly, and LinkedIn is labeled as her own account.
+  - Script check: 10 quotations; 9 exact matches; 1 differs only in capitalization (source begins "Because"; the case begins mid-sentence with "because").
+
+- Kept the lowercase "because" quotation (only the capital letter differs from the source).
+- Claude drafted **Section V (Scaling up and switching vendors)**, ~460 words, using Option 3 material: the enterprise decision (S4, S7), the Nabla report (S3, attributed to Fierce because Kaiser's papers name no vendor), the Aug 2024 Abridge announcement (S2, S3), the EHR-integration reason (S7), Kaiser's venture-arm investment in Abridge (S3), adoption across vendors (S7), and the data limitation the switch caused (S7).
+  - *Fact surfaced:* Kaiser's Aug 2024 release says it had worked with Abridge "for the past year," which overlaps with TPMG's pilot of the first vendor. The case reports both facts without guessing why.
+  - Corrections before saving: replaced Claude's unsourced description of Epic ("a major EHR vendor") with Fierce's own words ("health IT giant"); changed "a continuing negotiation" (Claude's framing) to "the product itself had kept changing"; changed "a cost to the evidence" to "limited the analysis."
+  - Script check: all quotations matched the sources (ignoring capitalization).
+
+- Approved Section V. Claude drafted **Section VI (What Kaiser's own results showed)**, ~440 words: accuracy review and AI errors (S1), time results including the small in-basket increase (S7), physician and patient surveys (S7), and what the studies could not show (S1, S7).
+  - *Case writer's calculation (labeled as such in the text):* 15,791 hours ÷ 7,260 physicians ≈ 2.2 hours per physician for the year. Not a figure from the study; included to give students a sense of scale.
+  - Corrections before saving: Claude had shortened three survey findings in ways that changed their meaning slightly ("positive impact on their visits" → the source's "visit interactions"; "improved their work satisfaction" → "positive effect on their work satisfaction"; "said the visit was better" → "positive impact on the quality of their visit"). All three were restored to the source's wording.
+  - Script check: all quotations matched the sources (ignoring capitalization).
+
+- I asked Claude to show how the "two hours per physician per year" line is used. Claude showed the paragraph with each sentence labeled study vs. its own arithmetic, and gave three options (keep, keep with caveat, cut). **I chose to keep it with a caveat:** "though most of the savings went to the heaviest users and the figure covers note time only (case writer's calculation, not a figure from the study)."
+
+- Claude drafted **Section VII (The outside view)**, ~310 words: the PHTI report (with its Kaiser and Abridge taskforce ties disclosed), the UCLA randomized trial (S8) and the Wisconsin randomized trial of Abridge (S9).
+  - Corrections before saving: removed a closing comment of Claude's own ("a finding that readers of the PHTI report could interpret in more than one way") because no source says it; changed "published on November 26, 2025" to "reported in late November 2025" because the UCLA release doesn't give the paper's exact publication date; restated the UCLA result in the release's own terms (Nabla's reduction was "9.5% larger than the control arm").
+  - Script check: all quotations matched the sources.
+  - Running total: ~2,550 words through Section VII (limit 3,000).
+
+- Approved Section VII. Claude drafted **Section VIII (The decision ahead)** and **5 discussion questions**. Section VIII lays out three paths from the sources (push adoption deeper, prove the value, turn time into capacity) and states in the text that the framing is the case writer's. It ends on an open question with no recommendation.
+  - Corrections before saving: removed Claude's flourish "Physicians had voted with their phones"; changed "patients the tool did not yet serve equally well" (overstated; the sources say "uncertain") to "open questions about how well the tool served every patient."
+- **Length:** the full draft came to ~3,000 words, right at the limit with no room for the export disclaimer. Claude trimmed ~90 words of lower-value detail (Dr. Lee's intermediate roles, Parodi's opening line, a 2-physician survey comment, the UCLA "two hours of paperwork" quote, a duplicate Hoberman quote). No sourced facts the argument depends on were removed. **Final: ~2,900 words** (range 1,500–3,000).
+- **Whole-case checks:** (1) script matched all **71 quoted phrases** in the case against the source files, 0 not found; (2) cross-document check: every figure in the case also appears in the Additional Sources document or comes from S2/S13 (founding year, Dr. Lee's career dates). Added 2 items to verification-debt.yaml: Dr. Lee's turnover claim (attributed, unverified) and the two-hours-per-physician calculation (labeled as case writer's).
+  - *Honest caveat:* Claude wrote and checked this case itself. The assignment and the starter kit both recommend an independent check (a fresh AI session or a person) before submission.
+
+- Asked how the two-hours figure is labeled. Claude explained that it did the arithmetic, but the document labels it "(case writer's calculation, not a figure from the study)," with me as the case writer and author who chose to keep it. AI assistance is disclosed in this log and will be disclosed in the export disclaimer. **I chose to keep the label as "case writer's calculation."** No change made.
+
