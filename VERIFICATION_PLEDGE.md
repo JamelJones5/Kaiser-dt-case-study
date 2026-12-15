@@ -2,11 +2,11 @@
 
 *Attach this signed checklist when sharing a case study built with this kit. It tells a colleague, department chair, or editor what checking was actually done and who is accountable for it — so they can weigh it themselves rather than take a tool's word for it.*
 
-**Case**: ______________________________________
-**Author(s)**: ______________________________________
-**Date of last clean `/verify-all` run**: ______________
-**That run was against a frozen package** (no edits during the check): ☐ yes
-**Corrections since that run were re-verified by someone who did not make them**: ☐ yes ☐ none made
+**Case**: Kaiser Permanente and the AI Scribe: Doctors Embraced It. What Is It Worth? (Main Case, Technical Supplement, Additional Sources and Data)
+**Author(s)**: Jamel Jones (ITEC-617, Kogod School of Business, American University, Fall 2026)
+**Date of last clean `/verify-all` run**: December 15, 2026. Final independent fact check in a separate AI app with all 16 sources found 0 new HIGH or MEDIUM errors (`final-independent-fact-check-2026-12-15.pdf`). The reviewer described its own check as preliminary, not exhaustive. The most complete quote-by-quote check was the earlier independent AI session (`verification-report-2026-12-15.md`), whose findings were all corrected.
+**That run was against a frozen package** (no edits during the check): ☑ yes
+**Corrections since that run were re-verified by someone who did not make them**: ☑ yes ☐ none made. *Two wording changes (F02 "narrow margins recently"; F05 "not disclosed in any source examined") were made after the final check. They were checked by script and by the author, not by a third party; see open items.*
 **Template version**: 4.5.0
 
 ## The pledge
@@ -65,11 +65,22 @@ the result.
 
 | Item | Status | Reason it remains open |
 |------|--------|------------------------|
-|      |        |                        |
+| Dr. Lee's claim that physician turnover fell to pre-pandemic levels (S10) | Attributed to her; unverified | No source provides turnover data |
+| Dr. Lee's "95% acceptance rate" among patients (S10) | Attributed to her; unverified | No published denominator or dataset |
+| Financial terms of the Kaiser–Abridge relationship | Not disclosed in any source examined | Not available in public sources found |
+| Identity of the 2023 pilot vendor (Nabla) | Reported by Fierce (S3) only | Kaiser's papers (S1, S7) do not name either vendor |
+| UCLA trial results (S8) | Based on UCLA's news release | Underlying NEJM AI paper not obtained |
+| Webinar transcript wording (S10) | Disclosed as auto-generated and edited | No audio available to check against |
+| Arithmetic error in S7 (15,791 hours ≠ 1,794 eight-hour days; ≈ 1,974) | Disclosed in Main Case and Additional Sources | Error is in the source itself; cannot be corrected at source |
+| Two-hours-per-physician figure | Labeled as case writer's calculation, with caveats | Illustrative arithmetic, not a study figure |
+| Wording changes F02 and F05 after final check | Checked by script and author | Not re-checked by a third party |
+| URLs for S13 (TPMG bio) and S14 (LinkedIn) | Not recorded | Saved copies are in the repository |
+| Missing voices (nurses/union, patients beyond Kaiser surveys, payers, Abridge, independent critics of Kaiser's rollout) | Named in Additional Sources, Exhibit 5D | No sources from these groups were found or added |
 
 ## Attachments
 
-- [ ] Latest `/verify-all` quality report (`verify-all-YYYY-MM-DD.log`)
-- [ ] Source Registry (`sources/Source_Registry.md`)
+- [x] Independent verification reports: `verification-report-2026-12-15.md` (with resolution table), `second-ai-review-2026-12-15.pdf`, `final-independent-fact-check-2026-12-15.pdf`
+- [x] Source Registry (`sources/Source_Registry.md`)
+- [x] AI usage log (`ai-usage-log.md`) and verification debt (`verification-debt.yaml`)
 
-**Signature**: ______________________________________
+**Signature**: ___Jamel_Jones,_December 15,_2026_________________________

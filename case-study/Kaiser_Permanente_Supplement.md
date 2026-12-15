@@ -23,7 +23,7 @@ The Wisconsin trial adds a related finding: professional coders judged that AI-a
 
 **Market size.** Two estimates help put the market in proportion. Menlo Ventures, based on a survey of 550 executives, estimates that U.S. health care organizations spent **$600 million** on ambient scribes in 2025 and **$950 million** in 2026, the latter based on a September 2026 survey [S16]. PitchBook estimates a *minimum* annual U.S. revenue opportunity of **$3.8 billion** for ambient scribing, plus at least $1.5 billion more if vendors add revenue-cycle tools [S15]. On these figures, 2026 spending was roughly a quarter of PitchBook's minimum opportunity (case writer's calculation). The two sources use different methods: one measures spending reported by buyers, the other estimates potential revenue for investors.
 
-**Prices.** PitchBook reports, based on industry conversations, that large health system pricing fell from $1,600 per seat in 2020 to $600 in 2023 (the note does not say whether per month or per year). Citing press reports, it puts Microsoft's list price at about $600 per month per seat and Abridge's in the $200–300 range [S15]. List prices are not contract prices; Kaiser's terms are not public.
+**Prices.** PitchBook reports, based on industry conversations, that large health system pricing fell from $1,600 per seat in 2020 to $600 in 2023 (the note does not say whether per month or per year). Citing press reports, it puts Microsoft's list price at about $600 per month per seat and Abridge's in the $200–300 range [S15]. List prices are not contract prices; Kaiser's terms are not disclosed in any source examined for this case.
 
 ## 2. Competitive Landscape
 

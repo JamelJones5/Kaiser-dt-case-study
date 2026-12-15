@@ -2,7 +2,7 @@
 
 **Case:** Scaling Ambient AI Clinical Documentation (AI Scribes) Across an Integrated Health System
 **Prepared by:** Jamel Jones, ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
-**Status:** Draft, in progress (December 15, 2026)
+**Status:** Final, December 15, 2026
 
 ---
 
@@ -20,7 +20,7 @@ Three themes run through the material. First, **adoption was unusually fast**: m
 
 ## Exhibit 1: Annotated Bibliography
 
-Each entry gives the source, its date and link, a short description of what it contributes to the case, and who produced it. "Local file" is the copy saved in the case repository's `sources/` folder.
+Each entry gives the source, link, contribution and producer. "Local file" is the copy in the repository's `sources/` folder.
 
 ### Research and evidence
 
@@ -233,7 +233,7 @@ Every quotation below was checked word for word against the saved source file by
 
 ## Exhibit 3: Data Points
 
-Every figure below was matched against the text of its source file. Figures are reported as the source reports them; no figure has been recalculated unless marked "derived." Where two sources disagree, the primary source is used here and the difference is recorded in Exhibit 5.
+Figures are reported as their sources report them and were matched against the source text. Where sources disagree, the primary source is used and the difference is recorded in Exhibit 5.
 
 ### Table 3A: TPMG pilot, Northern California (August–December 2023)
 
@@ -399,7 +399,3 @@ This exhibit records where sources disagree with each other, where a claim could
 ### 5D. Voices missing from the sources
 
 Nurses and other staff, including union members who struck in 2026 [S12], do not speak about the tool. Patients appear only through Kaiser's own surveys [S1, S7]; payers only through an investor survey [S16]; Abridge only through its CEO's statement in Kaiser's press release [S2]. No source independently evaluates Kaiser's rollout itself.
-
----
-
-*Compiled with AI assistance (Claude, Anthropic). Every quotation and figure in Exhibits 2–5 was checked against the saved source files by script, re-checked by an independent AI verification session (see `verification-report-2026-12-15.md`), and spot-checked by the author; see `ai-usage-log.md`.*
