@@ -12,10 +12,10 @@ Central registry of all source materials for the case study, with quality tier c
 
 | Tier | Count | Description |
 |------|-------|-------------|
-| T1 — Primary | 13 | Full-text source in `sources/` folder |
+| T1 — Primary | 15 | Full-text source in `sources/` folder |
 | T2 — Partial | 1 | Partial text, search-derived, or paywalled |
 | T3 — Referenced | 0 | Cited but not in repo; unverified |
-| **Total** | **14** | |
+| **Total** | **16** | |
 
 ### Tier Definitions
 
@@ -85,6 +85,8 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 | 10 | Tierney AA, Gayre G, Hoberman B, Mattern B, Ballesca M, Wilson Hannay SB, Castilla K, Lau CS, Kipnis P, Liu V, Lee K. "Ambient Artificial Intelligence Scribes: Learnings after 1 Year and over 2.5 Million Uses." NEJM Catalyst 6(5), DOI 10.1056/CAT.25.0040 | T1 | 2025-05 | NEJM Catalyst | COMPANY — all authors KP/TPMG; protagonist is senior author | reports/2025-05_NEJM-Catalyst_Tierney-Lee_One-Year-Follow-Up.pdf | One-year results: usage growth, heavy-user concentration, adoption not tied to age/tenure, time savings, physician and patient surveys. Primary source for one-year figures (supersedes DOR summary #5). Processing: EXTRACTED. |
 | 11 | Afshar M, et al. "A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being." NEJM AI 2025;2(12), doi 10.1056/aioa2500945 (author manuscript, PMC12858090) | T1 | 2025-11-26 | NEJM AI / PubMed Central | INDEPENDENT — academic health system in Wisconsin/Illinois, no KP tie | reports/2025-11_NEJM-AI_Afshar_Wisconsin-RCT_PMC.pdf | Randomized trial: ambient AI reduced work exhaustion but did not significantly raise professional fulfillment; 38% of notes AI-generated. Counterweight to KP pre/post results. Processing: EXTRACTED (author manuscript, not final typeset version). |
 | 12 | UCLA Health news release, "UCLA study finds AI scribes may reduce documentation time and improve physician well-being" | T1 | 2025-11-26 | UCLA Health | INDEPENDENT of KP — but INTERESTED in its own study (institution promoting its research) | reports/2025-11-26_UCLA-Health_RCT-News-Release.pdf | Summary of UCLA randomized trial in NEJM AI (238 physicians, 14 specialties; Microsoft DAX vs Nabla vs control): Nabla cut documentation time ~10% vs control; modest burnout improvements. Underlying paper (doi 10.1056/aioa2501000) not in repo. Processing: EXTRACTED. |
+| 15 | PitchBook Institutional Research, "Analyst Note: Healthtech AI Scribes — Can startup scribes outrun Epic?" (B. Wright et al.) | T1 | 2025-10-01 | PitchBook (a Morningstar company) | INDEPENDENT of Kaiser — but written for private-market investors (includes an investment-opportunity section) | reports/2025-10-01_PitchBook_Analyst-Note_Healthtech-AI-Scribes.pdf | Market sizing: minimum US revenue opportunity $3.8B for ambient scribing (+$1.5B with RCM agents); >40 vendors (100+ by some accounts); >$4.8B raised since 2019 by a select list of companies with scribe capabilities, $1.6B in 2025; Abridge $315.9M raise at $5.3B valuation (June 2025); per-seat pricing from industry conversations and press reports (Abridge $200–300/month); Epic's scribe (Art) limited release early 2026. Processing: EXTRACTED. |
+| 16 | Menlo Ventures, "2026: The State of AI in Healthcare" (G. Yap, J. Sanday, et al.) | T1 | 2026-11-16 | Menlo Ventures (venture capital firm), survey by Morning Consult | INTERESTED — VC firm; portfolio includes a scribe vendor (Heidi) and Anthropic (maker of Claude, the AI assistant used for this case); Abridge is not marked as a portfolio company. Survey of 550 executives, Sept 2026 | reports/2026-11-16_Menlo-Ventures_State-of-AI-in-Healthcare-2026.pdf | Actual spending: ambient scribe market $600M in 2025 (startups 67%) and $950M in 2026 (incumbents 46%); Microsoft and Epic took 68% of new scribe dollars; scribing 'largely commoditized'; 43% of payers say provider documentation/coding AI raised their medical cost trend; describes Kaiser's 2024 Abridge rollout. Processing: EXTRACTED. |
 ---
 
 ## Other Sources
@@ -114,4 +116,4 @@ A source that is EDITED or ASR may still be T1 for access purposes, but the case
 
 *Updated by `/add-sources`. Last updated: 2026-12-15.*
 
-Independent share: 5 of 14 (36%). No pending items.
+Independent share (of Kaiser): 6 of 16 (38%); Menlo counted as INTERESTED. No pending items.

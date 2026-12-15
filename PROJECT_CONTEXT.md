@@ -12,12 +12,12 @@ Quick reference for session continuity. Auto-maintained by skills — you do not
 
 ## Current Status
 
-**Phase**: Main Case drafted — next: Technical Supplement
+**Phase**: All three documents drafted — next: independent verification, pledge, PDFs, report
 
 **Documents** (required per case-config.yaml):
-- [x] Additional Sources — drafted 2026-12-15, ~4,760 words (case-study/Kaiser_Permanente_Additional_Sources.md)
+- [x] Additional Sources — drafted 2026-12-15, ~4,890 words after adding S13–S16 (case-study/Kaiser_Permanente_Additional_Sources.md)
 - [x] Main Case — drafted 2026-12-15, ~2,900 words (case-study/Kaiser_Permanente_Case.md)
-- [ ] Supplement — not started (target ~1,200 words; range 500–1,500)
+- [x] Supplement — drafted 2026-12-15, ~1,210 words (case-study/Kaiser_Permanente_Supplement.md)
 - Teaching Note — optional for this assignment; not being written
 
 ## Source Quality

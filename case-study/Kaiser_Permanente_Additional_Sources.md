@@ -8,13 +8,13 @@
 
 ## Summary of the Evidence
 
-This file collects the evidence behind the case: fourteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through February 2026, when Kaiser reported its 2025 financial results.
+This file collects the evidence behind the case: sixteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through February 2026, when Kaiser reported its 2025 financial results.
 
 Three themes run through the material. First, **adoption was unusually fast and voluntary**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent work finds reduced exhaustion but limited or unproven financial return [S5, S8, S9]. Third, **the vendor decision was not neutral**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3].
 
 **A note on who produced the evidence.** Nine of the fourteen sources were produced by Kaiser Permanente, its physicians and researchers, or the protagonist herself (marked COMPANY or self-reported below). They are good evidence of what Kaiser decided and why, but weaker evidence that the tool worked. Five sources are independent of Kaiser (marked INDEPENDENT). Where the two groups disagree, or where a summary disagrees with its own underlying study, the differences are listed in Exhibit 5.
 
-**Conventions.** Sources S1–S12 are numbered in date order; S13–S14, the protagonist's profiles, were added later. "PDF p." refers to the page counter in the saved PDF in the case repository. Quotations from S10 come from a transcript its publisher describes as auto-generated and edited for clarity; they are presented as the speaker's words as published, not as an exact record.
+**Conventions.** S1–S12 are in date order; S13–S16 were added later. "PDF p." is the page counter in the saved PDF. S10 is an auto-generated transcript its publisher says was edited for clarity; its quotations are not an exact record.
 
 ---
 
@@ -26,28 +26,38 @@ Each entry gives the source, its date and link, a short description of what it c
 
 **S1. Tierney AA, Gayre G, Hoberman B, Mattern B, Ballesca M, Kipnis P, Liu V, Lee K. "Ambient Artificial Intelligence Scribes to Alleviate the Burden of Clinical Documentation." *NEJM Catalyst Innovations in Care Delivery* 5, no. 3 (March 2024).**
 https://doi.org/10.1056/CAT.23.0404 · Local file: `reports/2024-03_NEJM-Catalyst_Tierney-Lee_Ambient-AI-Scribes.pdf`
-The primary account of TPMG's first deployment: the two-week test, the 10-week regional pilot, training, champions, patient consent, and a quality review of 35 AI-generated notes, including examples of AI errors. The vendor is not named. Dr. Kristine Lee is senior author.
+The primary account of TPMG's pilot, training, consent and quality review, including AI errors. The vendor is not named. Dr. Lee is senior author.
 *Producer:* COMPANY. All eight authors work for TPMG or Kaiser's Division of Research. Published as a commentary, not a controlled trial.
 
 **S7. Tierney AA, Gayre G, Hoberman B, Mattern B, Ballesca M, Wilson Hannay SB, Castilla K, Lau CS, Kipnis P, Liu V, Lee K. "Ambient Artificial Intelligence Scribes: Learnings after 1 Year and over 2.5 Million Uses." *NEJM Catalyst Innovations in Care Delivery* 6, no. 5 (May 2025).**
 https://doi.org/10.1056/CAT.25.0040 · Local file: `reports/2025-05_NEJM-Catalyst_Tierney-Lee_One-Year-Follow-Up.pdf`
-The one-year results (October 2023 to December 2024): usage, estimated time saved, physician and patient surveys, and the only first-hand explanation of why Kaiser switched vendors in 2024. Notes that usage data could not be matched across the two vendors.
+One-year results: usage, time saved, surveys, and the only first-hand explanation of the 2024 vendor switch.
 *Producer:* COMPANY. Same research team as S1; Dr. Lee is senior author.
 
 **S9. Afshar M, Ryan Baumann M, Resnik F, et al. "A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being." *NEJM AI* 2, no. 12 (published November 26, 2025). Author manuscript, PubMed Central PMC12858090.**
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090 · doi 10.1056/aioa2500945 · Local file: `reports/2025-11_NEJM-AI_Afshar_Wisconsin-RCT_PMC.pdf`
-A randomized trial of 66 practitioners in Wisconsin and Illinois using **Abridge**, the vendor Kaiser chose. Found reduced work exhaustion and less time on notes, but no significant gain in professional fulfillment; the authors report that diagnostic billing codes "improved." The strongest independent test of the tool Kaiser now uses.
+A randomized trial of 66 practitioners using **Abridge**, the vendor Kaiser chose: less exhaustion and note time, no significant gain in fulfillment, and diagnostic billing codes that "improved."
 *Producer:* INDEPENDENT of Kaiser. The saved copy is the author manuscript, not the final typeset version.
 
 **S8. UCLA Health. "UCLA study finds AI scribes may reduce documentation time and improve physician well-being." News release, November 26, 2025.**
 https://www.uclahealth.org/news/release/ucla-study-finds-ai-scribes-may-reduce-documentation-time · Local file: `reports/2025-11-26_UCLA-Health_RCT-News-Release.pdf`
-Summarizes a randomized trial of 238 UCLA physicians comparing Microsoft DAX and Nabla with usual care. Results were modest, and physicians reported occasional clinically significant inaccuracies. The underlying paper (doi 10.1056/AIoa2501000) is not in the repository.
+Summarizes UCLA's randomized trial of Microsoft DAX and Nabla. The underlying paper (doi 10.1056/AIoa2501000) is not in the repository.
 *Producer:* INDEPENDENT of Kaiser, but a university promoting its own study. The release notes it was drafted with help from an AI model.
 
 **S5. Peterson Health Technology Institute (PHTI) AI Taskforce. *Adoption of Artificial Intelligence in Healthcare Delivery Systems: Early Applications and Impacts.* March 2025.**
 https://phti.org/wp-content/uploads/sites/3/2025/03/PHTI-Adoption-of-AI-in-Healthcare-Delivery-Systems-Early-Applications-Impacts.pdf · Local file: `reports/2025-03_PHTI_AI-Taskforce-Report_Ambient-Scribes.pdf`
-The main source for industry context: market size and vendors, adoption patterns, evidence on burnout and financial return, and the risk that AI-assisted coding raises spending. Includes vendor profiles.
+The main source for industry context, evidence on burnout and financial return, and vendor profiles.
 *Producer:* INDEPENDENT (nonprofit evaluator). Disclosure: the taskforce included a Kaiser Permanente vice president of AI (Daniel Yang, MD), as well as vendors, including Abridge, and investors.
+
+**S15. Wright B, et al. "Analyst Note: Healthtech AI Scribes." PitchBook, October 1, 2025.**
+Local file: `reports/2025-10-01_PitchBook_Analyst-Note_Healthtech-AI-Scribes.pdf`
+Market sizing, vendor funding and per-seat pricing for ambient scribes, and Epic's entry into the market.
+*Producer:* INDEPENDENT of Kaiser; written for investors.
+
+**S16. Menlo Ventures. "2026: The State of AI in Healthcare." November 16, 2026.**
+Local file: `reports/2026-11-16_Menlo-Ventures_State-of-AI-in-Healthcare-2026.pdf`
+Survey-based estimates of health care AI spending, including the ambient scribe market in 2025 and 2026 and the shift toward incumbent vendors.
+*Producer:* INTERESTED (venture capital firm; its portfolio includes a scribe vendor and Anthropic, maker of the AI assistant used for this case).
 
 ### Company announcements and summaries
 
@@ -58,7 +68,7 @@ Announces the Abridge tool across Kaiser, with statements from Kaiser executives
 
 **S6. Greene J. "AI-assisted notetaking gains steady support from Kaiser Permanente physicians." Kaiser Permanente Division of Research, April 1, 2025.**
 https://divisionofresearch.kaiserpermanente.org/ai-assisted-notetaking-gains-steady-support-from-kaiser-permanente-physicians/ · Local file: `news/2025-04-01_KP-Division-of-Research_One-Year-Review.pdf`
-Kaiser's plain-language summary of S7, with quotes from Dr. Lee, Vincent Liu, MD, and Aaron Tierney, PhD. Useful for quotes; **not** used for figures, because at least one figure differs from S7 (Exhibit 5).
+Kaiser's summary of S7, with quotes from Dr. Lee and co-authors. **Not** used for figures, because at least one differs from S7 (Exhibit 5).
 *Producer:* COMPANY (Kaiser's research arm summarizing its own study).
 
 **S11. Kaiser Permanente. "Kaiser Permanente and Risant Health report 2025 financial results." Press release, February 6, 2026.**
@@ -70,17 +80,17 @@ The financial base for the case, with statements from CEO Greg A. Adams and CFO 
 
 **S4. AMA Update podcast. "AI scribes for clinicians: How ambient listening in medicine works and future AI use cases." American Medical Association, January 6, 2025.**
 https://www.ama-assn.org/practice-management/digital-health/ai-scribes-clinicians-how-ambient-listening-medicine-works-and-0 · Local file: `transcripts/2025-01-06_AMA-Update-Podcast_Hoberman.pdf`
-Interview with Brian Hoberman, MD, chief information officer of The Permanente Federation and TPMG. Confirms the vendor switch and full deployment, and names fit to specialty workflows as the main barrier.
+Interview with Brian Hoberman, MD, TPMG's chief information officer, on the vendor switch and deployment.
 *Producer:* COMPANY speaker on an AMA platform; TPMG is a member of the AMA's Health System Program. Published transcript; no edit note found.
 
 **S10. Permanente Medicine. "Permanente Live — Digital health and AI: Hope, hype, and hard truths" (page title: "What health systems should know about digital health and AI"). Webinar and transcript, December 12, 2025.**
 https://permanente.org/watch-digital-health-and-al-webinar/ · Local file: `transcripts/2025-12-12_Permanente-Live-Webinar-Transcript.pdf`
-The protagonist's most direct account of why and how TPMG adopted the tool, with claimed effects on turnover and recruiting. Host: Stephen Parodi, MD. Second guest: Caroline Pearson, executive director of PHTI.
+The protagonist's most direct account of the rollout, with PHTI's Caroline Pearson as second guest.
 *Producer:* COMPANY (Kaiser's own program). **The transcript is auto-generated and "edited for clarity" according to the page; it is not an exact record.**
 
 **S13. The Permanente Medical Group. "Kristine Lee, MD — Associate Executive Director." Official leadership biography (undated; saved December 15, 2026).**
 Local file: `transcripts/2026-12-15_TPMG-Leadership-Bio_Kristine-Lee.pdf`
-The protagonist's official background: education, residency, and TPMG leadership roles since 2008, and her current title of Associate Executive Director and Chief Transformation Officer.
+The protagonist's official background and current title.
 *Producer:* COMPANY.
 
 **S14. LinkedIn profile, "Kristine Lee, MD" (viewed December 15, 2026).**
@@ -92,7 +102,7 @@ Self-reported, dated career history, including service on a CEO transition team 
 
 **S3. Landi H. "Kaiser Permanente rolls out Abridge's gen AI clinical tech across 40-hospital system." *Fierce Healthcare*, August 14, 2024.**
 https://www.fiercehealthcare.com/health-tech/kaiser-permanente-rolls-out-abridges-gen-ai-clinical-tech-across-40-hospitals-60 · Local file: `news/2024-08-14_Fierce-Healthcare_Landi_Abridge-Rollout.pdf`
-Independent coverage of the August 2024 announcement. Adds facts absent from Kaiser's release: Kaiser's venture arm is an Abridge investor, Abridge's funding, and TPMG's earlier announced rollout of Nabla's tool.
+Independent coverage of the August 2024 announcement, adding Kaiser's investment in Abridge and the earlier Nabla rollout.
 *Producer:* INDEPENDENT (trade press, executive editor).
 
 **S12. Asser J. "Kaiser Permanente edges margins higher in 2025 as costs, labor pressures mount." *HealthLeaders*, February 10, 2026.**
@@ -289,6 +299,12 @@ Every figure below was matched against the text of its source file. Figures are 
 | Metric | Value | Source |
 |---|---|---|
 | Ambient scribe vendors in use | About 60 | S5, p. 3 |
+| Ambient scribe vendors (alternative count) | More than 40; more than 100 by some accounts | S15 |
+| U.S. spending on ambient scribes | $600 million (2025); $950 million (2026) | S16 |
+| Incumbents' share of new scribe spending, 2026 | 68% | S16 |
+| Minimum U.S. annual revenue opportunity | $3.8 billion | S15 |
+| Abridge valuation, June 2025 | $5.3 billion | S15 |
+| Reported list prices per seat per month | Microsoft about $600; Abridge $200–300 (press reports) | S15 |
 | Investment in the segment, past three years | More than $600 million | S5, p. 13 |
 | Expected time for scribes to largely penetrate the ambulatory market | 24–36 months (view of experts consulted by PHTI) | S5, p. 13 |
 | U.S. physicians reporting burnout, 2023 | 48% | S5, p. 9 |
@@ -368,6 +384,7 @@ This exhibit records where sources disagree with each other, where a claim could
 | 4 | Size of the physician survey | "Based on 102 responses" (S7, p. 7) | Figure 6 labeled "N=67"; also shows 65% vs. 66% in the text (S7, p. 10) | Use "102 responses" for the survey. Avoid the weekly-use percentages, or note the gap. Possibly only 67 answered that question; the paper does not say. |
 | 5 | What the 7,260 physicians did | "used by 7,260 TPMG physicians" (S7, p. 2) | "7,260 unique physicians accessed one or both AI scribe products" (S7, p. 10) | Use "used" with care; "accessed" may include light or one-time use. |
 | 6 | Time saved | 15,791 hours (S7, p. 5) | "nearly 16,000 hours" (S6, p. 1) | Use 15,791 (S6 rounds). |
+| 6a | Investment in scribe companies | More than $600 million over three years (S5, p. 13) | More than $4.8 billion since 2019 (S15) | Different scopes and periods; do not compare directly. |
 | 7 | Dr. Lee's title | "Associate Executive Director of Virtual Medicine" (S1, p. 14); "...of Virtual Medicine and Internal Medicine Physician" (S7, p. 14); "associate executive director of virtual medicine and technology" (S6, p. 2) | "Associate Executive Director, Technology, Innovation, Virtual & Desktop Medicine, and the Virtual Medical Center" (S10, p. 2, December 2025) | Her official bio (S13) gives the current title: Associate Executive Director and Chief Transformation Officer. Use that, and note her title at the time of each event where it matters. |
 
 ### 5B. Claims that could not be confirmed from the sources
