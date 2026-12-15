@@ -27,3 +27,9 @@ items:
     status: flagged
     note: "Labeled in text as case writer's calculation with caveats."
     date_added: "2026-12-15"
+  - claim: "15,791 hours = roughly 1,794 8-hour working days"
+    document: "Main Case, Section VI; Additional Sources, Table 3B"
+    source_needed: "None; arithmetic error in source S7 (pp. 1, 5): 15,791 / 8 = 1,974"
+    status: verified
+    note: "Error in the source itself, caught by independent verification on 2026-12-15. Documents now report 15,791 hours and note the source's error."
+    date_added: "2026-12-15"

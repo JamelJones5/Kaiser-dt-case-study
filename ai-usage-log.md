@@ -237,3 +237,35 @@ This log records which AI tools were used, key prompts, where AI output was help
   - Note: the independent verifier was given the documents just before these two fixes.
   - These are **draft** PDFs for reviewers. The final submission PDFs still need the final disclaimer (after verification) and the Canvas file names.
 
+- **Independent verification completed.** The separate AI session (did not author the documents) saved its report as verification-report-2026-12-15.md. Results: Main Case 64/64 quotations exact; Supplement 11/11; Additional Sources Exhibit 2 34/34; ~245 figures checked; **no fabricated quotes, statistics or sources**. Findings: 1 HIGH, 4 MEDIUM, 14 LOW.
+  - **H1 (wrong source count):** already fixed in the export step, just after the verifier received its copies.
+  - **M1, a real error in Claude's own framing:** Claude had grouped the Wisconsin trial's "diagnostic billing codes improved" with the higher-billing risk (Supplement table; Additional Sources 5C #14). Claude checked the source (S9 pp. 8, 30): it means **better ICD-10 coding accuracy as judged by professional coders** (6.87 vs. 5.94 out of 10), not higher billing. Ironically, this is the very ambiguity I had flagged earlier ("don't put words in mouths"), and the earlier wording still implied the wrong meaning.
+  - **M2, an error in the source itself:** S7 says 15,791 hours equals "roughly 1,794 8-hour working days," but 15,791 ÷ 8 = **1,974**. Claude confirmed the arithmetic. Both Claude and the source missed it; Claude's own checks had confirmed only that the case matched the source, not that the source was right.
+  - **M3:** the Main Case stated as fact that the two trials were "the first controlled tests"; this is only UCLA's own claim about its study.
+  - **M4:** the Additional Sources summary cited UCLA and Wisconsin for "limited or unproven financial return," but those trials didn't measure money.
+  - 14 LOW items (e.g., the "standard AI-based tool" quote appears only in Fierce, not Kaiser's release; patient percentages are of 116 respondents, not 118; "every note" is only in Kaiser's paper; "emergency settings" not in the source).
+  - *Lesson:* the author-run script checks caught wording mismatches but not meaning errors or errors inside a source; the independent reader caught both.
+
+- I asked to see exactly where the 2025 paper's "8-hour working days" math is wrong. Claude showed two places in S7: **PDF page 5** ("15,791 hours or roughly 1,794 8-hour working days in the year following implementation") and the **summary on PDF page 1** ("more than 15,700 hours for users — equivalent to 1,794 working days"). Check: 15,791 ÷ 8 = 1,973.9, about **1,974** days; and 1,794 × 8 = 14,352 hours. The hours figure appears twice and consistently (15,791 and "more than 15,700"), so the days figure is most likely a digit swap (1,974 → 1,794), but the paper doesn't say which number is wrong.
+
+
+### ⭐ Key verification finding: an arithmetic error inside Kaiser's own published study
+
+- **What the source says:** the 2025 NEJM Catalyst one-year paper (S7) says the time saved was "15,791 hours or roughly 1,794 8-hour working days" (PDF p. 5), and repeats "1,794 working days" in its opening summary (PDF p. 1).
+- **What the math says:** 15,791 ÷ 8 = **1,974** days. Working backward, 1,794 days × 8 = 14,352 hours, which doesn't match. The hours figure appears twice and consistently, so the days figure is most likely a digit swap (1,974 → 1,794). The paper doesn't say which is wrong.
+- **How we caught it:** not in drafting. Claude's own script confirmed only that our case **matched** the source, not that the source was **right**. The **independent verification session** caught it by redoing the arithmetic, I asked to see exactly where it appeared, and I checked it with a calculator.
+- **What we changed:** the Main Case (Section VI) now reports 15,791 hours and states that the paper's conversion is an error, "found during verification of this case." The Additional Sources records it in Table 3B and as a new discrepancy (Exhibit 5A #6b). It is also logged in verification-debt.yaml as verified.
+- **Lesson for my report:** checking that a quote or number matches its source is not the same as checking that it is true. Even a peer-reviewed paper from the case's own organization can contain an error that passes through every summary built on it.
+
+### Fixes applied from the independent verification (all approved by me)
+
+- **F1 (HIGH)** wrong source count: already fixed (sixteen sources; six independent; one INTERESTED).
+- **F2 (MEDIUM)** "billing codes improved": Claude had placed this under "higher billing." Rewritten in all three documents as more accurate ICD-10 coding judged by professional coders (S9 pp. 8, 30); the documents now say the trial did not measure billing levels.
+- **F3 (MEDIUM)** the 1,794-days arithmetic error in the source (above).
+- **F4 (MEDIUM)** "first controlled tests" is now attributed to UCLA's own claim.
+- **F5 (MEDIUM)** summary citations: UCLA and Wisconsin cited for exhaustion only; PHTI for financial return.
+- **F6–F19 (LOW):** "standard AI-based tool" attributed to Fierce only; champions "joined by 21 more"; "limited in our ability to evaluate" quoted exactly; 116 of 118 patients noted; "every note" replaced with sourced wording; Supplement header discloses S10's edited status; Dragon Copilot cites S15/S16; PHTI's "a primary contributor" replaces an unsourced line; Menlo's 2026 figure labeled as from a September 2026 survey; S4 "an enterprise vendor" (not Abridge by name); "acute care settings such as the hospital"; date range corrected; source tags added; Main Case discloses that the UCLA release was AI-assisted. F7 (Lee 2005 vs 2008) needed no change: LinkedIn shows residency from 2005 to 2008, then joining TPMG in 2008 as the bio says.
+- **Word limits:** to absorb the added explanations, Claude trimmed lower-value detail from the Main Case (now ~2,950 words including the header note) and removed seven Additional Sources data rows that no other document cites (now ~4,900 words). No evidence used in the Main Case or Supplement was removed. Supplement ~1,280 words.
+- **Re-check after fixes:** script matched every quotation against the sources: Main Case 66/66, Supplement 12/12, Additional Sources all (only article titles and labels unmatched, as expected).
+- Added a **Resolution** table to verification-report-2026-12-15.md showing how each finding was handled. Regenerated the draft PDFs (Case 7 pp., Supplement 5 pp., Additional Sources 17 pp.).
+

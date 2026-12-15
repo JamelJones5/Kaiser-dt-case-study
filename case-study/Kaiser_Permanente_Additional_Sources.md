@@ -8,9 +8,9 @@
 
 ## Summary of the Evidence
 
-This file collects the evidence behind the case: sixteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through February 2026, when Kaiser reported its 2025 financial results.
+This file collects the evidence behind the case: sixteen sources covering Kaiser Permanente's adoption of ambient artificial intelligence (AI) "scribes," which listen to a doctor–patient visit and draft the clinical note for the doctor to review. The sources span August 2023, when The Permanente Medical Group (TPMG) in Northern California began a two-week test with 47 physicians, through November 2026, when Menlo Ventures reported on the scribe market; the protagonist's profiles were saved in December 2026.
 
-Three themes run through the material. First, **adoption was unusually fast**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent work finds reduced exhaustion but limited or unproven financial return [S5, S8, S9]. Third, **the vendor decision was not neutral**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3].
+Three themes run through the material. First, **adoption was unusually fast**: more than 7,000 TPMG physicians used the tool in its first 14 months [S7]. Second, **the evidence of benefit is strongest for physician experience and weakest for money**: Kaiser's own studies report time savings and positive surveys [S1, S7], while independent trials find reduced exhaustion [S8, S9] and PHTI finds financial return unproven [S5]. Third, **the vendor decision was not neutral**: Kaiser piloted one vendor's product, then chose Abridge as its enterprise standard in August 2024 [S3, S7], and Kaiser's venture arm is an Abridge investor [S3].
 
 **A note on who produced the evidence.** Nine of the sixteen sources were produced by Kaiser Permanente, its physicians and researchers, or the protagonist herself (marked COMPANY or self-reported below). They are good evidence of what Kaiser decided and why, but weaker evidence that the tool worked. Six are independent of Kaiser (marked INDEPENDENT), and one, an investor survey, is marked INTERESTED. Where the two groups disagree, or where a summary disagrees with its own underlying study, the differences are listed in Exhibit 5.
 
@@ -36,7 +36,7 @@ One-year results: usage, time saved, surveys, and the only first-hand explanatio
 
 **S9. Afshar M, Ryan Baumann M, Resnik F, et al. "A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being." *NEJM AI* 2, no. 12 (published November 26, 2025). Author manuscript, PubMed Central PMC12858090.**
 https://pmc.ncbi.nlm.nih.gov/articles/PMC12858090 · doi 10.1056/aioa2500945 · Local file: `reports/2025-11_NEJM-AI_Afshar_Wisconsin-RCT_PMC.pdf`
-A randomized trial of 66 practitioners using **Abridge**, the vendor Kaiser chose: less exhaustion and note time, no significant gain in fulfillment, and diagnostic billing codes that "improved."
+A randomized trial of 66 practitioners using **Abridge**, the vendor Kaiser chose: less exhaustion and note time, no significant gain in fulfillment, and more accurate diagnostic coding as judged by professional coders.
 *Producer:* INDEPENDENT of Kaiser. The saved copy is the author manuscript, not the final typeset version.
 
 **S8. UCLA Health. "UCLA study finds AI scribes may reduce documentation time and improve physician well-being." News release, November 26, 2025.**
@@ -218,7 +218,7 @@ Every quotation below was checked word for word against the saved source file; t
 > — Kristine Lee, MD [S10, PDF p. 15]
 
 > "How do you consent to patient who's potentially having some life or critical event happening?"
-> — Kristine Lee, MD, on using AI in hospital and emergency settings [S10, PDF p. 15]
+> — Kristine Lee, MD, on using AI in acute care settings such as the hospital [S10, PDF p. 15]
 
 > "Both doctors and patients highly value face-to-face contact during a visit, and the AI scribe supports that."
 > — Vincent Liu, MD, MSc, chief data officer, TPMG [S6, PDF p. 3]
@@ -247,12 +247,10 @@ Every figure below was matched against the text of its source file. Figures are 
 | Physicians who used the tool in the pilot | 3,442 | S1, p. 6 |
 | Encounters assisted in the pilot | 303,266 | S1, p. 6 |
 | Physicians with 100 or more uses | 968 (top user: 1,210 encounters) | S1, p. 8 |
-| Weekly uses | 19,911 in week 1; above 30,000 in 7 of 10 weeks | S1, p. 8 |
 | Training | 1-hour virtual webinar, delivered across 21 medical centers | S1, p. 4 |
 | Champions network | 21 physician champions, who recruited 200 local champions | S1, p. 6 |
 | Time to explain the tool and get patient consent | About 30 seconds | S1, p. 5 |
 | Quality review of AI notes | 35 notes; average 48 of 50 | S1, p. 2 |
-| Time in notes, before → after (unadjusted means, primary care analysis) | Users 5.3 → 4.8 min; nonusers 5.0 → 4.7 min | S1, p. 8 |
 | Early patient survey | 21 surveys, one clinic: 71% said doctor spent more time speaking with them; 81% said less time looking at the screen | S1, pp. 8–9 |
 
 ### Table 3B: First year, Northern California (October 16, 2023 – December 28, 2024)
@@ -262,11 +260,9 @@ Every figure below was matched against the text of its source file. Figures are 
 | Physicians who used an AI scribe | 7,260 | S7, p. 2 |
 | Encounters assisted | 2,576,627 | S7, p. 2 |
 | Physicians with 100 or more uses | 3,447 (top user: close to 7,000) | S7, p. 2 |
-| Share of visits using the scribe (first vendor) | Mental health ~50%; emergency medicine 36%; primary care 34% | S7, p. 2 |
 | Share of all uses by the top third of users | 89% | S7, p. 4 |
-| Average user | 47 years old; 19 years out of training (neither predicted higher use) | S7, p. 4 |
 | Reduction in time in notes vs. nonusers | 0.7 min per note (high users); 0.15 min (low users) | S7, p. 5 |
-| Estimated total time saved in notes | 15,791 hours, about 1,794 eight-hour working days | S7, p. 5 |
+| Estimated total time saved in notes | 15,791 hours. The paper converts this to "roughly 1,794 8-hour working days," but 15,791 ÷ 8 ≈ 1,974; see Exhibit 5 | S7, pp. 1, 5 |
 | Reductions vs. nonusers (difference-in-differences, minutes) | Pajama time 1.03; time outside 7 a.m.–7 p.m. 1.83; notes per appointment 0.40; orders per appointment 0.07 | S7, p. 7 |
 | Increase vs. nonusers | In-basket time per appointment, +0.10 minutes | S7, p. 7 |
 | Physician survey | 102 responses (adult and family medicine) | S7, p. 7 |
@@ -292,7 +288,7 @@ Every figure below was matched against the text of its source file. Figures are 
 | Abridge capability (vendor claim) | More than 14 languages; more than 50 specialties | S2, p. 3 |
 | Abridge funding, August 2024 | $212.5 million raised, including a $150 million Series C (February 2024) | S3, p. 1 |
 | Abridge funding, March 2025 | About $460 million total; latest a $250 million Series D (February 2025) | S5, p. 17 |
-| Financial terms of the Kaiser–Abridge relationship (price, license fees, or whether Kaiser pays per user) | **Not disclosed in any source.** S3 calls it a "partnership"; S4 calls Abridge the "enterprise vendor." Only the first, unnamed pilot vendor is described as licensed ("product access licenses," S1, p. 4). | S1, S3, S4 |
+| Financial terms of the Kaiser–Abridge relationship (price, license fees, or whether Kaiser pays per user) | **Not disclosed in any source.** S3 calls it a "partnership"; S4 refers to "an enterprise vendor" without naming it. Only the first, unnamed pilot vendor is described as licensed ("product access licenses," S1, p. 4). | S1, S3, S4 |
 
 ### Table 3D: Industry context and independent trials
 
@@ -306,14 +302,12 @@ Every figure below was matched against the text of its source file. Figures are 
 | Abridge valuation, June 2025 | $5.3 billion | S15 |
 | Reported list prices per seat per month | Microsoft about $600; Abridge $200–300 (press reports) | S15 |
 | Investment in the segment, past three years | More than $600 million | S5, p. 13 |
-| Expected time for scribes to largely penetrate the ambulatory market | 24–36 months (view of experts consulted by PHTI) | S5, p. 13 |
 | U.S. physicians reporting burnout, 2023 | 48% | S5, p. 9 |
 | Annual cost of burnout-related turnover and reduced hours | $4.6 billion | S5, p. 9 |
 | UCLA trial size | 238 physicians, 14 specialties, about 72,000 encounters | S8, p. 2 |
 | UCLA: time per note (Nabla arm vs. control) | Down 41 seconds (4:30 → 3:49) vs. 18 seconds; reduction 9.5% larger than control | S8, p. 3 |
 | UCLA: Microsoft DAX arm | Smaller decrease; not statistically significant | S8, p. 3 |
 | UCLA: burnout scores | About 7% better than control in both AI arms | S8, p. 3 |
-| UCLA: patients declining the tool | Fewer than 10% | S8, p. 4 |
 | Wisconsin trial (Abridge) size | 66 practitioners; 71,487 notes, of which 27,092 (38%) used ambient AI | S9, p. 2 |
 | Wisconsin: work exhaustion | −0.44 points on a 5-point scale (significant) | S9, p. 2 |
 | Wisconsin: professional fulfillment | +0.14 points (authors: not significant) | S9, p. 2 |
@@ -332,7 +326,6 @@ Every figure below was matched against the text of its source file. Figures are 
 | Capital spending | 4,785 | 3,661 | S11, p. 4 |
 | Members (December 31, 2025) | Nearly 13.1 million | — | S11, p. 2 |
 | Hospitals / medical offices (December 31, 2025) | 55 / 847 | — | S11, p. 2 |
-| Community benefit contribution | $5.3 billion | $4.6 billion | S11, p. 3 |
 | Workers on strike since January 26, 2026 | More than 30,000 (California and Hawaii) | — | S12, p. 2 |
 
 *Note:* the 2025 financial figures include Risant Health (Geisinger and Cone Health), so they cover a larger organization than the one that adopted the AI scribe in 2023–2024. No source gives Kaiser's spending on AI scribes specifically, or states the financial terms of its agreement with Abridge.
@@ -385,6 +378,7 @@ This exhibit records where sources disagree with each other, where a claim could
 | 5 | What the 7,260 physicians did | "used by 7,260 TPMG physicians" (S7, p. 2) | "7,260 unique physicians accessed one or both AI scribe products" (S7, p. 10) | Use "used" with care; "accessed" may include light or one-time use. |
 | 6 | Time saved | 15,791 hours (S7, p. 5) | "nearly 16,000 hours" (S6, p. 1) | Use 15,791 (S6 rounds). |
 | 6a | Investment in scribe companies | More than $600 million over three years (S5, p. 13) | More than $4.8 billion since 2019 (S15) | Different scopes and periods; do not compare directly. |
+| 6b | **Arithmetic error inside the source** | "15,791 hours or roughly 1,794 8-hour working days" (S7, p. 5; also "1,794 working days" in the summary, p. 1) | 15,791 ÷ 8 ≈ **1,974** days; 1,794 × 8 = 14,352 hours | The hours figure is stated twice and consistently, so the days figure is most likely a digit swap; the paper does not say. Use 15,791 hours and note the error. **Caught during independent verification** of this case. |
 | 7 | Dr. Lee's title | "Associate Executive Director of Virtual Medicine" (S1, p. 14); "...of Virtual Medicine and Internal Medicine Physician" (S7, p. 14); "associate executive director of virtual medicine and technology" (S6, p. 2) | "Associate Executive Director, Technology, Innovation, Virtual & Desktop Medicine, and the Virtual Medical Center" (S10, p. 2, December 2025) | Her official bio (S13) gives the current title: Associate Executive Director and Chief Transformation Officer. Use that, and note her title at the time of each event where it matters. |
 
 ### 5B. Claims that could not be confirmed from the sources
@@ -402,7 +396,7 @@ This exhibit records where sources disagree with each other, where a claim could
 |---|---|---|
 | 12 | What are the financial terms between Kaiser and Abridge? | Not disclosed anywhere (Exhibit 3, Table 3C). The return on investment cannot be calculated. |
 | 13 | How does Kaiser's investment in Abridge affect the vendor decision? | Kaiser's venture arm is an Abridge investor (S3, p. 1). The research papers' disclosure statements say each author has "nothing to disclose" (S1, p. 14; S7, p. 15); those statements cover the individual authors, and neither paper names a vendor or mentions the organization's investment. |
-| 14 | Do the time savings change anything financially? | S1 states the goal was not to shorten visits (p. 12). PHTI and Pearson raise the opposite risk: more complete coding may raise billing (S5, p. 4; S10, p. 7). The Wisconsin trial (S9) found diagnostic billing codes "improved." |
+| 14 | Do the time savings change anything financially? | S1 states the goal was not to shorten visits (p. 12). PHTI and Pearson raise the opposite risk: more complete coding may raise billing (S5, p. 4; S10, p. 7). The Wisconsin trial (S9) found AI-assisted notes more accurately coded, as judged by professional coders (pp. 8, 30); it did not measure billing levels. |
 | 15 | Does the tool slightly increase other work? | S7 reports a small *increase* in in-basket time per appointment (p. 7). Kaiser's summary (S6) does not mention it. |
 | 16 | Does it work equally well for all patients? | Initially limited to English-only encounters (S1, p. 11). S7 says the authors are "still uncertain" about patients with disabilities and did not analyze results by demographic group (p. 13). |
 | 17 | Can Kaiser afford to keep investing? | 2025 operating margin was 1.1% (S11, p. 4); the CFO says investment returns have been used to "bridge the gap" in operating performance (S11, p. 3); more than 30,000 workers were on strike in early 2026 (S12, p. 2). |

@@ -3,23 +3,25 @@
 **Companion to the Main Case**, ITEC-617 Information and Technology, Kogod School of Business, American University, Fall 2026
 **Prepared by:** Jamel Jones
 
-> Source numbers in brackets refer to *Kaiser Permanente Case Study: Additional Sources and Data*. Figures are reported as each source reports them. Arithmetic by the case writer is labeled as such. Glossary definitions without a source number are general explanations by the case writer.
+> Source numbers in brackets refer to *Kaiser Permanente Case Study: Additional Sources and Data*. Figures are reported as each source reports them. Arithmetic by the case writer is labeled as such. Glossary definitions without a source number are general explanations by the case writer. The webinar transcript [S10] is auto-generated and edited for clarity, so its quotations are not an exact record.
 
 ---
 
 ## 1. Industry Economics
 
-**The problem ambient AI targets.** PHTI estimates that administrative complexity "causes an estimated $250 billion in wasteful spending" in U.S. health care [S5]; PitchBook, citing a 2019 study, puts the figure at $266 billion [S15]. Documentation is a major part of that burden. PHTI reports that 48% of physicians reported burnout in 2023, at an estimated cost of $4.6 billion a year in turnover and reduced work hours [S5].
+**The problem ambient AI targets.** PHTI estimates that administrative complexity "causes an estimated $250 billion in wasteful spending" in U.S. health care [S5]; PitchBook, citing a 2019 study, puts the figure at $266 billion [S15]. PHTI names time spent on administrative tasks as "a primary contributor" to burnout and reports that 48% of physicians reported burnout in 2023, at an estimated cost of $4.6 billion a year in turnover and reduced work hours [S5].
 
 **How a health system might earn a return.** PHTI identifies more visits and more revenue per visit as possible financial returns, and tracks clinician attrition as an outcome [S5]:
 
 | Path | What it means | What the evidence says |
 |---|---|---|
 | More capacity | Saved time is used for more patient visits | PHTI rates the effect on patient encounters "mixed"; Pearson saw "very little adoption" of this approach [S5, S10] |
-| More revenue per visit | Fuller notes support higher billing codes | PHTI warns this "may increase healthcare spending"; the Wisconsin trial found diagnostic billing codes "improved"; 43% of payers say provider AI has raised their costs [S5, S9, S16] |
+| More revenue per visit | Fuller notes support higher billing codes | PHTI warns this "may increase healthcare spending"; 43% of payers say provider documentation and coding AI has raised their costs [S5, S16] |
 | Workforce retention | Less burnout keeps physicians | PHTI finds emerging evidence of lower burnout, but "too early to draw a conclusion" on clinician attrition [S5] |
 
-**Market size.** Two estimates help put the market in proportion. Menlo Ventures, based on a survey of 550 executives, estimates that U.S. health care organizations spent **$600 million** on ambient scribes in 2025 and **$950 million** in 2026 [S16]. PitchBook estimates a *minimum* annual U.S. revenue opportunity of **$3.8 billion** for ambient scribing, plus at least $1.5 billion more if vendors add revenue-cycle tools [S15]. On these figures, 2026 spending was roughly a quarter of PitchBook's minimum opportunity (case writer's calculation). The two sources use different methods: one measures spending reported by buyers, the other estimates potential revenue for investors.
+The Wisconsin trial adds a related finding: professional coders judged that AI-assisted notes matched final billing diagnoses more accurately [S9]. That trial measured coding accuracy, not billing levels.
+
+**Market size.** Two estimates help put the market in proportion. Menlo Ventures, based on a survey of 550 executives, estimates that U.S. health care organizations spent **$600 million** on ambient scribes in 2025 and **$950 million** in 2026, the latter based on a September 2026 survey [S16]. PitchBook estimates a *minimum* annual U.S. revenue opportunity of **$3.8 billion** for ambient scribing, plus at least $1.5 billion more if vendors add revenue-cycle tools [S15]. On these figures, 2026 spending was roughly a quarter of PitchBook's minimum opportunity (case writer's calculation). The two sources use different methods: one measures spending reported by buyers, the other estimates potential revenue for investors.
 
 **Prices.** PitchBook reports, based on industry conversations, that large health system pricing fell from $1,600 per seat in 2020 to $600 in 2023. Citing press reports, it puts Microsoft's list price at about $600 per month per seat and Abridge's in the $200–300 range [S15]. List prices are not contract prices; Kaiser's terms are not public.
 
@@ -34,7 +36,7 @@
 | Vendor | Founded / status | Funding or value | Source |
 |---|---|---|---|
 | Abridge (Kaiser's choice) | 2018 | About $460M raised by Feb. 2025; $5.3B valuation, June 2025 | S5, S15 |
-| Microsoft (DAX Copilot; Dragon Copilot) | Acquired Nuance, 2022 | $19.7B acquisition | S5 |
+| Microsoft (DAX Copilot; Dragon Copilot) | Acquired Nuance, 2022 | $19.7B acquisition | S5, S15, S16 |
 | Nabla (reported Kaiser pilot vendor) | 2018 | $49M raised | S3, S5 |
 | Suki | 2017 | $168M raised | S5 |
 | DeepScribe | 2017 | $60M raised | S5 |
@@ -49,7 +51,7 @@
 
 **EHR integration.** In 2023, TPMG's tool was not connected to the EHR, so physicians moved drafts in through a secure web page [S1]. The second vendor offered direct EHR integration, one of the two reasons Kaiser gave for switching [S7]. In the Wisconsin trial, Abridge was connected to Epic through Epic's own interfaces and the FHIR data standard [S9].
 
-**Errors and the human in the loop.** Generative AI can produce hallucinations, which TPMG's researchers defined as "false information provided without sound basis" [S1]. TPMG found a few such errors and some omissions [S1]; UCLA physicians reported occasional clinically significant inaccuracies [S8]. Kaiser, UCLA and PHTI all stress physician review of every note [S1, S5, S8].
+**Errors and the human in the loop.** Generative AI can produce hallucinations, which TPMG's researchers defined as "false information provided without sound basis" [S1]. TPMG found a few such errors and some omissions [S1]; UCLA physicians reported occasional clinically significant inaccuracies [S8]. Kaiser's training stressed physicians' responsibility to review all clinical documentation [S1], and UCLA's senior author said, "Physicians must remain vigilant in reviewing AI-generated documentation" [S8].
 
 **Measuring quality and impact.** TPMG rated notes with a modified version of a standard instrument, the PDQI-9, adding checks for hallucination and bias [S1]. Kaiser measured time savings by comparing changes among users with changes among nonusers (difference-in-differences) [S1, S7]. Users chose to adopt the tool, and Kaiser's heaviest users differed from others before deployment, for example in time spent on notes [S7]; the pilot authors called their time findings exploratory [S1]. The UCLA and Wisconsin studies instead assigned physicians to the tool at random [S8, S9]; UCLA's lead author described his as "the first randomized trial to rigorously evaluate whether AI scribes deliver on their promise" [S8].
 
