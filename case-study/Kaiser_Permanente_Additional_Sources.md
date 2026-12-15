@@ -396,6 +396,10 @@ This exhibit records where sources disagree with each other, where a claim could
 | 16 | Does it work equally well for all patients? | Initially limited to English-only encounters (S1, p. 11). S7 says the authors are "still uncertain" about patients with disabilities and did not analyze results by demographic group (p. 13). |
 | 17 | Can Kaiser afford to keep investing? | Kaiser and Risant's combined 2025 operating margin was 1.1% (S11, p. 4); the CFO says investment returns have been used to "bridge the gap" in operating performance (S11, p. 3); more than 30,000 workers were on strike in early 2026 (S12, p. 2). |
 
+### 5D. Voices missing from the sources
+
+Nurses and other staff, including union members who struck in 2026 [S12], do not speak about the tool. Patients appear only through Kaiser's own surveys [S1, S7]; payers only through an investor survey [S16]; Abridge only through its CEO's statement in Kaiser's press release [S2]. No source independently evaluates Kaiser's rollout itself.
+
 ---
 
 *Compiled with AI assistance (Claude, Anthropic). Every quotation and figure in Exhibits 2–5 was checked against the saved source files by script, re-checked by an independent AI verification session (see `verification-report-2026-12-15.md`), and spot-checked by the author; see `ai-usage-log.md`.*

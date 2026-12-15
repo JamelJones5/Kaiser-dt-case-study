@@ -306,3 +306,13 @@ This log records which AI tools were used, key prompts, where AI output was help
 - Saved the second review's correction log in the repository as second-ai-review-2026-12-15.pdf. Regenerated the draft PDFs. Script re-check: all quotations still match the sources.
 - *Lesson:* two different AI reviewers caught different things. The one **with** the sources caught factual errors (including the source's own arithmetic error); the one **without** the sources caught framing and implication problems (e.g., "not neutral," "the question facing Dr. Lee"). Both were useful, and neither alone was enough.
 
+
+## Verification Pledge walkthrough, 3:31 PM ET
+
+- Claude walked me through VERIFICATION_PLEDGE.md item by item with evidence from today. Items I can affirm now: 0, 1 (with the caveat that I directed the checks and verified a sample myself), 2, 3 (open items disclosed), 4, 6 (draft stage), 7. Not yet: **5 (missing voices not named in the documents)** and **8 (the last 11 fixes were checked only by Claude's script, not by someone who didn't make them)**.
+- I asked what the missing voices are and whether to run the final independent check in the other AI app, this time with the sources. Claude recommended yes: a different app is more independent than another Claude session, and giving it the sources fixes the main limitation of the second review.
+- Claude made **verification-packet-checklist.md**: the 3 documents and 16 sources to upload (source number → file → folder), a priority order if the app limits uploads, and a ready-to-paste fact-checking prompt. It also tells me **not** to upload the earlier review reports or the AI log, so the reviewer reads cold.
+
+- **I approved the missing-voices paragraph as written.** Added to the Additional Sources as **Exhibit 5D, "Voices missing from the sources"**: nurses and other staff, including union members who struck in 2026 [S12]; patients (only through Kaiser's own surveys [S1, S7]); payers (only through an investor survey [S16]); Abridge (only through its CEO's statement in Kaiser's press release [S2]); and no source that independently evaluates Kaiser's rollout itself. This addresses Pledge item 5. Additional Sources now ~4,940 words (under the 5,000 cap).
+- Regenerated all three draft PDFs. **The documents are now frozen** for the final independent check in the other app.
+
