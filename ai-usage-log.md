@@ -341,3 +341,10 @@ This log records which AI tools were used, key prompts, where AI output was help
 - **Prompt:** "yes, please draft an outline from my ai usage log."
 - Claude read this log and drafted an outline for the two-page report as a Claude doc ("Two-page report outline: Kaiser AI scribe case"). It has a word budget per section, the required header fields, and evidence from this log for each of the four graded sections: Case Study Quality, Quality Verification, Reflection & Learning, and AI Tool Usage & Process.
 - The outline gives evidence and prompts only. **I will write the report, especially the Reflection section, in my own words.**
+
+## Preparing the repository to go public, Dec 16, 2026, ~5:30 PM ET
+
+- Signed the Verification Pledge and pushed it.
+- Claude checked the repository before it went public: no unsaved changes, and no passwords, keys or private settings files. I decided to keep the source PDFs in the repository, because my professor can access those articles himself.
+- I deleted the three old `_DRAFT.pdf` exports on the GitHub website, then pulled the change into GitHub Desktop.
+- Claude added an intro to the top of README.md so visitors see my case first: title, my name and course, links to the final PDFs, the usage log, the pledge, the source registry and the three independent reviews. The starter kit's original README stays below it.

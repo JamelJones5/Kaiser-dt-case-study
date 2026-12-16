@@ -1,3 +1,32 @@
+# Kaiser Permanente: Scaling Ambient AI Scribes Across an Integrated Health System
+
+**Jamel Jones** · ITEC-617, Kogod School of Business, American University · Fall 2026  
+Individual Assignment: Use Agentic AI to Research, Create, Review, and Share a DT Case Study
+
+A teaching case about Dr. Kristine Lee of The Permanente Medical Group and Kaiser Permanente's rollout of the Abridge ambient AI scribe. It asks who captures the return when physicians adopt a tool faster than its financial value can be measured.
+
+## Final case documents
+
+| Document | File |
+| --- | --- |
+| Main Case | [Jones_Jamel_CaseStudy_1_Narrative.pdf](exports/Jones_Jamel_CaseStudy_1_Narrative.pdf) ([markdown](case-study/Kaiser_Permanente_Case.md)) |
+| Technical Supplement | [Jones_Jamel_CaseStudy_2_TechSupplement.pdf](exports/Jones_Jamel_CaseStudy_2_TechSupplement.pdf) ([markdown](case-study/Kaiser_Permanente_Supplement.md)) |
+| Additional Sources | [Jones_Jamel_CaseStudy_3_AdditionalSources.pdf](exports/Jones_Jamel_CaseStudy_3_AdditionalSources.pdf) ([markdown](case-study/Kaiser_Permanente_Additional_Sources.md)) |
+| All three combined | [Jones_Jamel_CaseStudy_Documents.pdf](exports/Jones_Jamel_CaseStudy_Documents.pdf) |
+
+## Process and verification
+
+- [AI usage log](ai-usage-log.md): every session, prompt, correction and lesson
+- [Verification Pledge](VERIFICATION_PLEDGE.md) (signed)
+- [Source registry](sources/Source_Registry.md): 16 sources with tier and independence labels
+- Independent reviews: [first verification report](verification-report-2026-12-15.md), [second AI review](second-ai-review-2026-12-15.pdf), [final fact check](final-independent-fact-check-2026-12-15.pdf)
+
+AI-assisted with Claude (Anthropic). The author reviewed and approved every quotation, figure and correction.
+
+---
+
+*This repository was created from the Agentic AI Case Study Development Starter Kit. The kit's original README follows.*
+
 # Agentic AI Case Study Development Starter Kit
 
 A starter kit for creating Harvard Business School (HBS)-style MBA case studies from digital sources, guided by AI.
