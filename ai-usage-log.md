@@ -335,3 +335,9 @@ This log records which AI tools were used, key prompts, where AI output was help
 - **Word counts including the disclaimer and footer:** Main Case 2,975 (limit 3,000), Supplement 1,417 (limit 1,500), Additional Sources 4,942 (limit 5,000). To make room, Claude trimmed a few secondary sentences (Epic partnership line, human scribes, founding year, CEO-transition detail) and shortened two exhibit introductions; it also removed the Additional Sources closing note, now covered by the final disclaimer. No cited evidence the case relies on was removed.
 - **Verification Pledge filled in** (except the signature, which is mine): case, author, date and description of the final check (including that the reviewer called it preliminary), "frozen package: yes," an honest note that the F02/F05 wording changes were not re-checked by a third party, an 11-row open-items table, and attachments (all three review reports, Source Registry, AI usage log, verification debt).
 
+
+## Two-page report outline, ~4:15 PM ET
+
+- **Prompt:** "yes, please draft an outline from my ai usage log."
+- Claude read this log and drafted an outline for the two-page report as a Claude doc ("Two-page report outline: Kaiser AI scribe case"). It has a word budget per section, the required header fields, and evidence from this log for each of the four graded sections: Case Study Quality, Quality Verification, Reflection & Learning, and AI Tool Usage & Process.
+- The outline gives evidence and prompts only. **I will write the report, especially the Reflection section, in my own words.**
